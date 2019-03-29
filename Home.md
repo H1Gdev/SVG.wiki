@@ -1,5 +1,172 @@
-`Svg.SvgElement`
-`Svg.SvgVisualElement`
+# SVG
 
-Svg.SvgVisualElement
- public abstract GraphicsPath Path(ISvgRenderer renderer);
+Scalable Vector Graphics
+
+## W3C
+
+[Latest version](https://www.w3.org/TR/SVG/)
+
+* [SVG 2](https://www.w3.org/TR/SVG2/)
+* [SVG 1.1 (Second Edition)](https://www.w3.org/TR/SVG11/)
+* [SVG 1.0](https://www.w3.org/TR/SVG10/)
+
+## MDN
+
+[SVG: Scalable Vector Graphics](https://developer.mozilla.org/docs/Web/SVG)
+
+# [SVG](https://github.com/vvvv/SVG)
+
+## Svg
+
+### Elements
+
+|Class|Element|
+|:-|:-|
+|`SvgFragment`|`<svg>`|
+|`SvgRectangle`|`<rect>`|
+|`SvgCircle`|`<circle>`|
+|`SvgEllipse`|`<ellipse>`|
+|`SvgLine`|`<line>`|
+|`SvgPolygon`|`<polygon>`|
+|`SvgPolyline`|`<polyline>`|
+|`SvgPath`|`<path>`|
+|`SvgText`|`<text>`|
+|`SvgTextSpan`|`<tspan>`|
+|`SvgDefinitionList`|`<defs>`|
+|`SvgUnknownElement`||
+|`NonSvgElement`||
+
+|`SvgElement`||
+|:-:|:-:|
+|&uarr;||
+|`SvgVisualElement`||
+|&uarr;|&uarr;|
+|`SvgPathBasedElement`|`SvgTextBase`|
+|&uarr;||
+|`SvgMarkerElement`||
+
+#### SvgElement
+
+##### Attribute
+```cs
+protected internal virtual SvgAttributeCollection Attributes { get; }
+// -> SVG attributes
+
+public SvgCustomAttributeCollection CustomAttributes { get; }
+// -> User custom attributes
+```
+
+#### SvgVisualElement
+
+##### Boundary
+
+```cs
+public abstract GraphicsPath Path(ISvgRenderer renderer);
+// renderer
+//  null -> Boundary with stroke.
+//  other -> Boundary without stroke.
+
+public RectangleF Bounds { get; }
+// -> Boundary with stroke.
+```
+
+#### SvgDocument
+
+* Load
+	* Open
+	* FromSvg
+* Save
+	* Write
+* Draw
+	* Draw
+
+#### SvgElementFactory
+
+#### SvgElementAttribute
+
+### Attributes
+
+#### TypeConverter
+
+[TypeConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverter)
+
+[TypeConverterAttribute](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverterattribute)
+
+|Class|Type|
+|:-|:-|
+|`SvgUnitConverter`|length|
+|`SvgPaintServerFactory`|color|
+|`SvgPathBuilder`|path data|
+
+#### SvgPaintServer
+
+|`SvgElement`||||||
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|&uarr;||||||
+|`SvgPaintServer`||||||
+|&uarr;|&uarr;|&uarr;|&uarr;||&uarr;|
+|`SvgColourServer`|`SvgDeferredPaintServer`|`SvgFallbackPaintServer`|`SvgGradientServer`||`SvgPatternServer`|
+||||&uarr;|&uarr;||
+||||`SvgLinearGradientServer`|`SvgRadialGradientServer`||
+
+#### SvgAttributeAttribute
+
+### Render
+
+#### SvgRenderer
+
+* Implement `IGraphicsProvider` and `ISvgRenderer`.
+* Has `Graphics`.
+
+##### `Graphics` settings
+
+```cs
+public static ISvgRenderer FromImage(Image image)
+{
+    g.PixelOffsetMode = PixelOffsetMode.Half;
+    g.CompositingQuality = CompositingQuality.HighQuality; // for compositing.
+    // for text.
+    g.TextRenderingHint = TextRenderingHint.AntiAlias;
+    g.TextContrast = 1;
+}
+```
+
+```cs
+g.SmoothingMode = SmoothingMode.AntiAlias;
+// -> completely horizontal and one width lines are blurred...
+```
+
+## Svg.FilterEffects
+
+### Elements
+
+|Class|Element|
+|:-|:-|
+|`SvgFilter`|`<filter>`|
+|`SvgGaussianBlur`|`<feGaussianBlur>`|
+
+|`SvgElement`|
+|:-:|
+|&uarr;|
+|`SvgFilterPrimitive`|
+
+## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
+
+### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
+
+* Draw
+* Fill
+
+### [Brush](https://docs.microsoft.com/dotnet/api/system.drawing.brush)
+
+### [Pen](https://docs.microsoft.com/dotnet/api/system.drawing.pen)
+
+### [RectangleF](https://docs.microsoft.com/dotnet/api/system.drawing.rectanglef)
+
+## [System.Drawing.Drawing2D](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d)
+
+### [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath)
+
+* `GetBounds()`
+	* `GetBounds()` is readonly. (returns Bounds copied.)
+	* Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
