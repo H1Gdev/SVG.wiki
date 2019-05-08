@@ -145,10 +145,10 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 |`SvgFilter`|`<filter>`|
 |`SvgGaussianBlur`|`<feGaussianBlur>`|
 
-|`SvgElement`|
-|:-:|
-|&uarr;|
-|`SvgFilterPrimitive`|
+|`SvgElement`||
+|:-:|:-:|
+|&uarr;|&uarr;|
+|`SvgFilter`|`SvgFilterPrimitive`|
 
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
 
