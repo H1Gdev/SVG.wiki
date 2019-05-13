@@ -159,6 +159,10 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [Brush](https://docs.microsoft.com/dotnet/api/system.drawing.brush)
 
+#### [SolidBrush](https://docs.microsoft.com/dotnet/api/system.drawing.solidbrush)
+
+#### [TextureBrush](https://docs.microsoft.com/dotnet/api/system.drawing.texturebrush)
+
 ### [Pen](https://docs.microsoft.com/dotnet/api/system.drawing.pen)
 
 ### [RectangleF](https://docs.microsoft.com/dotnet/api/system.drawing.rectanglef)
