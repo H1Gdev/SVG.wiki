@@ -32,7 +32,7 @@ XML
  </text>
 
 <!-- default -->
-<text fill="red"   font-size="20" font-family="Verdana"                      x="150" y="320"> SVG is XML . </text>
+<text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="320"> SVG is XML . </text>
 <text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="360">  SVG  is  XML  .  </text>
 <text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="400">
 SVG
@@ -40,7 +40,7 @@ is
 XML
 .
 </text>
-<text fill="red"   font-size="20" font-family="Verdana"                      x="150" y="440">
+<text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="440">
 
 SVG
 
@@ -52,8 +52,8 @@ XML
 
 </text>
 <text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="480">	SVG	is	XML	.	</text>
-<text fill="red"   font-size="20" font-family="Verdana"                      x="150" y="520">		SVG		is		XML		.		</text>
-<text fill="red"   font-size="20" font-family="Verdana"                      x="150" y="560">
+<text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="520">		SVG		is		XML		.		</text>
+<text fill="red"   font-size="20" font-family="Verdana" xml:space="default"  x="150" y="560">
  SVG
 	is
  XML
@@ -62,7 +62,7 @@ XML
 
 
 <!-- preserve -->
-<text fill="green" font-size="20" font-family="Verdana"                      x="150" y="600"> SVG is XML . </text>
+<text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="600"> SVG is XML . </text>
 <text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="640">  SVG  is  XML  .  </text>
 <text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="680">
 SVG
@@ -70,7 +70,7 @@ is
 XML
 .
 </text>
-<text fill="green" font-size="20" font-family="Verdana"                      x="150" y="720">
+<text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="720">
 
 SVG
 
@@ -82,8 +82,8 @@ XML
 
 </text>
 <text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="760">	SVG	is	XML	.	</text>
-<text fill="green" font-size="20" font-family="Verdana"                      x="150" y="800">		SVG		is		XML		.		</text>
-<text fill="green" font-size="20" font-family="Verdana"                      x="150" y="840">
+<text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="800">		SVG		is		XML		.		</text>
+<text fill="green" font-size="20" font-family="Verdana" xml:space="preserve" x="150" y="840">
  SVG
 	is
  XML
