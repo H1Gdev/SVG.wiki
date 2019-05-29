@@ -114,6 +114,12 @@ public RectangleF Bounds { get; }
 
 #### SvgAttributeAttribute
 
+|Parameter|Description|
+|:-|:-|
+|Name||
+|NameSpace|Namespace URI.<br>svg, xml, xlink|
+|InAttributeDictionary||
+
 ### Render
 
 #### SvgRenderer
