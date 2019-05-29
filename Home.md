@@ -118,7 +118,7 @@ public RectangleF Bounds { get; }
 |:-|:-|
 |Name||
 |NameSpace|Namespace URI.(**svg**, xml, xlink)|
-|InAttributeDictionary|Do not write out.|
+|InAttributeDictionary|true: Do not write out.<br>**false**: write out.|
 
 ### Render
 
