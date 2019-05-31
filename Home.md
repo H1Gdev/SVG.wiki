@@ -19,6 +19,8 @@ Scalable Vector Graphics
 
 # [SVG](https://github.com/vvvv/SVG)
 
+[NuGet](https://www.nuget.org/packages/Svg/)
+
 ## Svg
 
 ### Elements
@@ -158,6 +160,11 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 |:-:|:-:|
 |&uarr;|&uarr;|
 |`SvgFilter`|`SvgFilterPrimitive`|
+
+## CSS
+
+* [ExCSS](https://github.com/TylerBrinks/ExCSS)
+* [Fizzler](https://github.com/atifaziz/Fizzler)
 
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
 
