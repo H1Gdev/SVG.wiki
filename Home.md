@@ -80,10 +80,10 @@ public RectangleF Bounds { get; }
 * Load
 	* Open
 	* FromSvg
-* Save
-	* Write
 * Draw
 	* Draw
+* Save
+	* Write
 
 #### SvgElementFactory
 
