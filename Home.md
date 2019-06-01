@@ -80,7 +80,7 @@ public RectangleF Bounds { get; }
 * Load
 	* Open
 	* FromSvg
-* Draw
+* Render
 	* Draw
 * Save
 	* Write
