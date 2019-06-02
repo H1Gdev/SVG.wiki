@@ -167,6 +167,7 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 * [ExCSS](https://github.com/TylerBrinks/ExCSS)
 * [Fizzler](https://github.com/atifaziz/Fizzler)
+	* like functional. 
 
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
 
