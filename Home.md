@@ -61,6 +61,13 @@ public SvgCustomAttributeCollection CustomAttributes { get; }
 // -> User custom attributes
 ```
 
+##### SvgAttributeCollection
+
+|Method||
+|:-|:-|
+|`GetAttribute`||
+|`GetInheritedAttribute`|== Indexer|
+
 #### SvgVisualElement
 
 ##### Boundary
