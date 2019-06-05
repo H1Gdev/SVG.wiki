@@ -89,6 +89,10 @@ public RectangleF Bounds { get; }
 
 #### SvgElementAttribute
 
+|Parameter|Description|
+|:-|:-|
+|ElementName||
+
 ### Attributes
 
 #### TypeConverter
