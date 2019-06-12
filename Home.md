@@ -131,7 +131,6 @@ public RectangleF Bounds { get; }
 |:-|:-|
 |Name||
 |NameSpace|Namespace URI.(**svg**, xml, xlink)|
-|InAttributeDictionary|true: Value is set in `Attributes`.<br>**false**: Value is not set in `Attributes`.|
 
 ### Render
 
