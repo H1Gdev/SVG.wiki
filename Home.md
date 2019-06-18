@@ -196,6 +196,10 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [RectangleF](https://docs.microsoft.com/dotnet/api/system.drawing.rectanglef)
 
+### [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region)
+
+* graphics shape
+
 ## [System.Drawing.Drawing2D](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d)
 
 ### [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath)
