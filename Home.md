@@ -198,7 +198,7 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region)
 
-* graphics shape
+* Graphics shape
 
 ## [System.Drawing.Drawing2D](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d)
 
