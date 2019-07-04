@@ -208,6 +208,12 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 	* `GetBounds()` is readonly. (returns Bounds copied.)
 	* Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
 
-# .NET Framework
+# .NET
 
-* [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download)
+[Download .NET](https://dotnet.microsoft.com/download)
+
+## .NET Framework
+
+## .NET Core
+
+* [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
