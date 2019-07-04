@@ -1,3 +1,5 @@
+https://github.com/vvvv/SVG/issues/391
+
 not found root element...
 
 ```svg
@@ -10,4 +12,11 @@ not found root element...
 </style>
 <path d="M5.67 10.53 A2.83465 2.83465 -180 1 0 0 10.53 A2.83465 2.83465 -180 1 0 5.67 10.53" stroke="black"/>
 </svg>
+```
+
+```
+document
+ html
+  head
+  body
 ```
