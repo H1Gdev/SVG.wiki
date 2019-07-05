@@ -142,3 +142,18 @@ https://github.com/vvvv/SVG/issues/280
 
 </svg>
 ```
+
+```svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1.02083in" height="1.82153in">
+
+<defs>
+<pattern id="grad12-13" x="0" y="0" width="1" height="1" patternContentUnits="objectBoundingBox">
+	<path d="M 0 0 L 0 1 L 1 1 z" fill="black"/>
+</pattern>
+</defs>
+
+<path d="M0 131.15 L30.6 113.15 L30.6 46.91 L0 64.91 L0 131.15 Z" fill="url(#grad12-13)"/>
+
+</svg>
+```
