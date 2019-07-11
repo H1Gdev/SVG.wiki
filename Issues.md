@@ -140,7 +140,7 @@ pattern...
 
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100">
 <defs>
 
 <!-- objectBoundingBox -->
@@ -163,6 +163,10 @@ pattern...
 <pattern id="p3" x="25" y="25" width="40" height="40" patternUnits="userSpaceOnUse" patternContentUnits="userSpaceOnUse">
   <rect x="5" y="5" width="10" height="10" />
 </pattern>
+
+<!-- link -->
+<pattern id="pl0" xlink:href="#p0" />
+<pattern id="pll0" xlink:href="#pl0" />
 
 </defs>
 
