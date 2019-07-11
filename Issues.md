@@ -167,6 +167,8 @@ pattern...
 <!-- link -->
 <pattern id="pl0" xlink:href="#p0" />
 <pattern id="pll0" xlink:href="#pl0" />
+<!-- overwrite if exists. -->
+<pattern id="pl1" x="0" y="0" xlink:href="#pl1" />
 
 </defs>
 
