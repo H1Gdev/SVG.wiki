@@ -147,7 +147,7 @@ pattern...
 <!-- width="1.0" height="1.0 -->
 <!-- userSpaceOnUse -->
 
-<!-- pattern offset(x, y) = (5, 5) (width, height) = (40, 40) -->
+<!-- pattern offset(x, y) = (5, 5) tile(width, height) = (40, 40) -->
 <pattern id="p0" x="0.0625" y="0.0625" width="0.5" height="0.5" patternUnits="objectBoundingBox" patternContentUnits="userSpaceOnUse">
   <rect x="5" y="5" width="10" height="10" />
 </pattern>
