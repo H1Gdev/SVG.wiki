@@ -175,3 +175,7 @@ pattern...
 <rect x="20" y="20" width="80" height="80" stroke-width="1" stroke="red" fill="url(#p0)" />
 </svg>
 ```
+
+https://github.com/vvvv/SVG/issues/435
+
+pattern ViewBox issue.
