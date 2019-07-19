@@ -156,11 +156,15 @@ pattern...
   <rect x="0.0625" y="0.0625" width="0.125" height="0.125" />
 </pattern>
 
-<pattern id="p2" x="25" y="25" width="40" height="40" patternUnits="userSpaceOnUse" patternContentUnits="objectBoundingBox">
+<pattern id="p2" x="6.25%" y="6.25%" width="50%" height="50%" patternUnits="objectBoundingBox" patternContentUnits="userSpaceOnUse">
+  <rect x="5" y="5" width="10" height="10" />
+</pattern>
+
+<pattern id="p3" x="25" y="25" width="40" height="40" patternUnits="userSpaceOnUse" patternContentUnits="objectBoundingBox">
   <rect x="0.0625" y="0.0625" width="0.125" height="0.125" />
 </pattern>
 
-<pattern id="p3" x="25" y="25" width="40" height="40" patternUnits="userSpaceOnUse" patternContentUnits="userSpaceOnUse">
+<pattern id="p4" x="25" y="25" width="40" height="40" patternUnits="userSpaceOnUse" patternContentUnits="userSpaceOnUse">
   <rect x="5" y="5" width="10" height="10" />
 </pattern>
 
@@ -172,7 +176,7 @@ pattern...
 
 </defs>
 
-<rect x="20" y="20" width="80" height="80" stroke-width="1" stroke="red" fill="url(#p0)" />
+<rect x="20" y="20" width="80" height="80" stroke-width="1" stroke="red" fill="url(#p2)" />
 </svg>
 ```
 
