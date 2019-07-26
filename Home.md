@@ -63,12 +63,10 @@ public SvgCustomAttributeCollection CustomAttributes { get; }
 
 ##### SvgAttributeCollection
 
-|Method||
-|:-|:-|
-|`GetAttribute`||
-|`GetInheritedAttribute`|== Indexer|
-
-`attributeValue` > `parentAttributeValue` > `defaultValue`
+|Method|||
+|:-|:-|:-|
+|`GetAttribute`|||
+|`GetInheritedAttribute`|== Indexer|`attributeValue` > `parentAttributeValue` > `defaultValue`|
 
 #### SvgVisualElement
 
