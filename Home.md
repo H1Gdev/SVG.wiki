@@ -68,6 +68,8 @@ public SvgCustomAttributeCollection CustomAttributes { get; }
 |`GetAttribute`||
 |`GetInheritedAttribute`|== Indexer|
 
+`attributeValue` > `parentAttributeValue` > `defaultValue`
+
 #### SvgVisualElement
 
 ##### Boundary
