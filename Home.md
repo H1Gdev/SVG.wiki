@@ -212,6 +212,8 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 	* `GetBounds()` is readonly. (returns Bounds copied.)
 	* Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
 
+### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
+
 # .NET
 
 [Download .NET](https://dotnet.microsoft.com/download)
