@@ -5,6 +5,8 @@ output.svg <- issue!!
 
 `lightgray` -> `lightgrey`
 
+`SvgColourConverter`
+
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
