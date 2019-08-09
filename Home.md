@@ -188,6 +188,10 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 * Draw
 * Fill
 
+### [ColorTranslator](https://docs.microsoft.com/dotnet/api/system.drawing.colortranslator)
+
+* LightGr**a**y is LightGr**e**y
+
 ### [Brush](https://docs.microsoft.com/dotnet/api/system.drawing.brush)
 
 #### [SolidBrush](https://docs.microsoft.com/dotnet/api/system.drawing.solidbrush)
