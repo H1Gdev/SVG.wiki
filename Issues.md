@@ -3,9 +3,20 @@ https://github.com/vvvv/SVG/issues/318
 __issue-318-01.svg
 output.svg <- issue!!
 
-`lightgray` -> `lightgrey`
-
 `SvgColourConverter`
+
+```svg
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="120">
+<!-- "gray" -> "gray" -->
+<rect x="10" y="10" width="20" height="20" fill="grey" />
+<rect x="10" y="40" width="20" height="20" fill="gray" />
+<!-- "lightgray" -> "lightgrey" -->
+<rect x="10" y="70" width="20" height="20" fill="lightgrey" />
+<rect x="10" y="100" width="20" height="20" fill="lightgray" />
+</svg>
+```
+
 
 https://github.com/vvvv/SVG/issues/84
 
