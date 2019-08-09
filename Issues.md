@@ -4,6 +4,7 @@ __issue-318-01.svg
 output.svg <- issue!!
 
 `SvgColourConverter`
+`ColorTranslator`
 
 ```svg
 <?xml version="1.0" encoding="utf-8"?>
