@@ -214,6 +214,16 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 
+## Implements [IDisposable](https://docs.microsoft.com/dotnet/api/system.idisposable)
+
+* [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region) ★
+* [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath) ★
+* [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
+* [Image](https://docs.microsoft.com/dotnet/api/system.drawing.image)
+* [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
+* [ImageAttributes](https://docs.microsoft.com/dotnet/api/system.drawing.imaging.imageattributes)
+* [StringFormat](https://docs.microsoft.com/dotnet/api/system.drawing.stringformat)
+
 # .NET
 
 [Download .NET](https://dotnet.microsoft.com/download)
