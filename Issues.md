@@ -3,6 +3,7 @@ https://github.com/vvvv/SVG/issues/318
 __issue-318-01.svg
 output.svg <- issue!!
 
+`lightgray` -> `lightgrey`
 
 https://github.com/vvvv/SVG/issues/84
 
