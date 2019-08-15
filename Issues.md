@@ -1,3 +1,11 @@
+https://github.com/vvvv/SVG/issues/114
+```svg
+  <path style="fill:url(#linearGradient18591);fill-opacity:1;stroke:#080602;stroke-width:2.82569265;marker-start:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.51851849" id="path17813" d="M 545.46429,351.50916 A 45.607384,42.414864 0 1 1 454.24952,351.50916 A 45.607384,42.414864 0 1 1 545.46429,351.50916 z" transform="matrix(0.003,-0.891,0.951,0.003,83.669,798.009)" />
+```
+
+`url(#linearGradient18591)` is not exists.
+
+
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
