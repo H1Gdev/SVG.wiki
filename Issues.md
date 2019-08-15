@@ -5,6 +5,8 @@ https://github.com/vvvv/SVG/issues/114
 
 `url(#linearGradient18591)` is not exists.
 
+* `IsInheritValue` remove `value == null ||`.
+* `SvgPaintServerFactory` return `SvgPaintServer.None`.
 
 https://github.com/vvvv/SVG/issues/84
 
