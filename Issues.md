@@ -8,6 +8,37 @@ https://github.com/vvvv/SVG/issues/114
 * `IsInheritValue` remove `value == null ||`.
 * `SvgPaintServerFactory` return `SvgPaintServer.None`.
 
+```svg
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="default" width="320" height="560" fill="lightgray">
+<defs>
+<linearGradient id="mycolor">
+<stop stop-color="red"/>
+</linearGradient>
+</defs>
+
+<rect x="10"  y="10"  width="60" height="60" fill="none" /><!-- none -->
+<rect x="10"  y="90"  width="60" height="60" fill="currentColor" /><!-- currentColor -->
+<rect x="10"  y="170" width="60" height="60" fill="blue" /><!-- color -->
+<rect x="10"  y="250" width="60" height="60" fill="url(#mycolor)" /><!-- funciri -->
+<rect x="10"  y="330" width="60" height="60" fill="inherit" /><!-- inherit -->
+
+<rect x="90"  y="10"  width="60" height="60" fill="url(#mycolor) none" /><!-- none -->
+<rect x="90"  y="90"  width="60" height="60" fill="url(#mycolor) currentColor" /><!-- currentColor -->
+<rect x="90"  y="170" width="60" height="60" fill="url(#mycolor) blue" /><!-- color -->
+
+<rect x="170" y="10"  width="60" height="60" fill="url(#nothing) none" /><!-- none -->
+<rect x="170" y="90"  width="60" height="60" fill="url(#nothing) currentColor" /><!-- currentColor -->
+<rect x="170" y="170" width="60" height="60" fill="url(#nothing) blue" /><!-- color -->
+
+<rect x="250" y="10"  width="60" height="60" fill="url(#nothing)" /><!-- error(none) -->
+<rect x="250" y="90"  width="60" height="60" fill="url(#nothing) inherit" /><!-- inherit -->
+<rect x="250" y="170" width="60" height="60" fill="url(#nothing) url(#mycolor)" /><!-- inherit -->
+<rect x="250" y="250" width="60" height="60" fill="url(#nothing) url(#mycolor) green" /><!-- inherit -->
+<rect x="250" y="330" width="60" height="60" fill="" /><!-- inherit -->
+</svg>
+```
+
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
