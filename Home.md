@@ -127,6 +127,8 @@ public RectangleF Bounds { get; }
 ||||&uarr;|&uarr;||
 ||||`SvgLinearGradientServer`|`SvgRadialGradientServer`||
 
+[SpecifyingPaint](https://www.w3.org/TR/SVG11/painting.html#SpecifyingPaint)
+
 #### SvgAttributeAttribute
 
 |Parameter|Description|
