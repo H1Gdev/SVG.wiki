@@ -39,6 +39,8 @@ https://github.com/vvvv/SVG/issues/114
 </svg>
 ```
 
+https://www.w3.org/TR/SVG11/painting.html#SpecifyingPaint
+
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
