@@ -234,6 +234,10 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 [Download .NET](https://dotnet.microsoft.com/download)
 
+[Target frameworks](https://docs.microsoft.com/dotnet/standard/frameworks)
+* [Supported target framework versions](https://docs.microsoft.com/dotnet/standard/frameworks#supported-target-framework-versions)
+* [How to specify target frameworks](https://docs.microsoft.com/dotnet/standard/frameworks#how-to-specify-target-frameworks)
+
 ## .NET Framework
 
 ## .NET Core
