@@ -49,6 +49,8 @@ https://www.w3.org/TR/SVG11/painting.html#SpecifyingPaint
 
 https://github.com/vvvv/SVG/issues/252
 
+`stop-color` is not black...(NotSet is black, but...)
+
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="699" height="200" version="1.1">
