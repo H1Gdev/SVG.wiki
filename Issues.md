@@ -47,6 +47,23 @@ https://github.com/vvvv/SVG/issues/114
 
 https://www.w3.org/TR/SVG11/painting.html#SpecifyingPaint
 
+https://github.com/vvvv/SVG/issues/252
+
+```svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="699" height="200" version="1.1">
+<defs>
+<linearGradient id="gradient1">
+<stop offset="0"    stop-color="#000" stop-opacity="0" />
+<stop offset="0.15" stop-color="#000" stop-opacity="0.3" />
+<stop offset="0.85" stop-color="#000" stop-opacity="0.3" />
+<stop offset="1"    stop-color="#000" stop-opacity="0" />
+</linearGradient>
+</defs>
+<rect fill="url(#gradient1)" width="699" height="200" />
+</svg>
+```
+
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
