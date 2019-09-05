@@ -54,10 +54,10 @@ https://github.com/vvvv/SVG/issues/252
 <svg xmlns="http://www.w3.org/2000/svg" width="699" height="200" version="1.1">
 <defs>
 <linearGradient id="gradient1">
-<stop offset="0"    stop-color="#000" stop-opacity="0" />
-<stop offset="0.15" stop-color="#000" stop-opacity="0.3" />
-<stop offset="0.85" stop-color="#000" stop-opacity="0.3" />
-<stop offset="1"    stop-color="#000" stop-opacity="0" />
+<stop               stop-opacity="0" />
+<stop offset="0.15" stop-opacity="0.3" />
+<stop offset="0.85" stop-opacity="0.3" />
+<stop offset="1"    stop-opacity="0" />
 </linearGradient>
 </defs>
 <rect fill="url(#gradient1)" width="699" height="200" />
