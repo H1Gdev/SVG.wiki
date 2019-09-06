@@ -198,6 +198,8 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 #### [SolidBrush](https://docs.microsoft.com/dotnet/api/system.drawing.solidbrush)
 
+#### [LinearGradientBrush](https://docs.microsoft.com/dotnet/api/system.windows.media.lineargradientbrush)
+
 #### [TextureBrush](https://docs.microsoft.com/dotnet/api/system.drawing.texturebrush)
 
 * Origin is `Graphics` (0, 0).
