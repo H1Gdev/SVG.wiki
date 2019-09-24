@@ -183,6 +183,12 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 * [Fizzler](https://github.com/atifaziz/Fizzler)
 	* like functional. 
 
+## [System.ComponentModel](https://docs.microsoft.com/dotnet/api/system.componentmodel)
+
+### [TypeConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverter)
+
+### [TypeConverterAttribute](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverterattribute)
+
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
 
 ### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
