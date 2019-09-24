@@ -187,6 +187,8 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [TypeConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverter)
 
+* If `destinationType` is [string](https://docs.microsoft.com/dotnet/api/system.string), `CanConvertTo` always returns true and `ConvertTo` calls [ToString](https://docs.microsoft.com/dotnet/api/system.object.tostring).
+
 ### [TypeConverterAttribute](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverterattribute)
 
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
