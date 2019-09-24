@@ -106,9 +106,9 @@ public RectangleF Bounds { get; }
 
 #### TypeConverter
 
-[TypeConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverter)
+[TypeConverter](#typeconverter-1)
 
-[TypeConverterAttribute](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverterattribute)
+[TypeConverterAttribute](#typeconverterattribute)
 
 |Class|Type|
 |:-|:-|
