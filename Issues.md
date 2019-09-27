@@ -1,3 +1,7 @@
+https://github.com/vvvv/SVG/issues/541
+
+`<g>` has canvas.
+
 https://github.com/vvvv/SVG/issues/252
 
 ```svg
