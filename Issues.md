@@ -1,6 +1,8 @@
 https://github.com/vvvv/SVG/issues/541
 
-`<g>` has canvas.
+`<g>` has canvas if opacity not 1.
+
+https://www.w3.org/TR/SVG11/masking.html#ObjectAndGroupOpacityProperties
 
 https://github.com/vvvv/SVG/issues/252
 
