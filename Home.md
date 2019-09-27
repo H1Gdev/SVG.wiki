@@ -252,4 +252,6 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ## .NET Core
 
+[dotnet/core](https://github.com/dotnet/core)
+
 * [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
