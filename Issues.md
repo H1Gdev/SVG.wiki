@@ -4,6 +4,10 @@ https://github.com/vvvv/SVG/issues/541
 
 https://www.w3.org/TR/SVG11/masking.html#ObjectAndGroupOpacityProperties
 
+and ...
+https://github.com/vvvv/SVG/pull/575
+
+
 https://github.com/vvvv/SVG/issues/252
 
 ```svg
