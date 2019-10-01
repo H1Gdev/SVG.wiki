@@ -9,7 +9,7 @@ https://github.com/vvvv/SVG/commit/3f4ee3330917fed60ae81d4640bab037bb01959e#diff
 
 ### inherit
 
-```svg
+```cs
             if (inherited || inherit)
             {
                 // error __issue-227-02.svg
