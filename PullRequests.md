@@ -1,3 +1,6 @@
+struct-use-10-f.svg is write issue ?
+
+
 ### Mask
 
 https://developer.mozilla.org/docs/Web/SVG/Element/mask
