@@ -230,6 +230,12 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 
+## [System.Drawing.Text](https://docs.microsoft.com/dotnet/api/system.drawing.text)
+
+### [InstalledFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.installedfontcollection)
+
+### [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
+
 ## Implements [IDisposable](https://docs.microsoft.com/dotnet/api/system.idisposable)
 
 * [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region) ★
