@@ -232,6 +232,8 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ## [System.Drawing.Text](https://docs.microsoft.com/dotnet/api/system.drawing.text)
 
+[Remarks](https://docs.microsoft.com/dotnet/api/system.drawing.text#remarks)
+
 ### [InstalledFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.installedfontcollection)
 
 ### [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
