@@ -17,6 +17,10 @@ Scalable Vector Graphics
 
 [SVG: Scalable Vector Graphics](https://developer.mozilla.org/docs/Web/SVG)
 
+## Software
+
+* [Inkscape](https://inkscape.org/)
+
 # [SVG](https://github.com/vvvv/SVG)
 
 [NuGet](https://www.nuget.org/packages/Svg/)
