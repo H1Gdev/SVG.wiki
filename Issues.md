@@ -8,6 +8,8 @@ https://github.com/vvvv/SVG/issues/592
   </g>
 </svg>
 ```
+Chrome and Firefox are not supported !!
+
 
 https://github.com/vvvv/SVG/issues/252
 
