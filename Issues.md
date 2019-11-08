@@ -1,3 +1,5 @@
+https://github.com/vvvv/SVG/issues/604
+
 https://github.com/vvvv/SVG/issues/592
 
 ```svg
