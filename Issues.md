@@ -1,17 +1,5 @@
 https://github.com/vvvv/SVG/issues/604
 
-https://github.com/vvvv/SVG/issues/592
-
-```svg
-<?xml version="1.0" encoding="utf-8"?>
-<svg x="0" y="0" width="600" height="600" preserveAspectRatio="xMidYMid" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xml="http://www.w3.org/XML/1998/namespace" version="1.1">
-  <g transform="scale(0.5)">
-    <image x="0" y="0" width="600" height="400" xlink:href="rect.svg" />
-  </g>
-</svg>
-```
-Chrome and Firefox are not supported !!
-
 
 https://github.com/vvvv/SVG/issues/252
 
