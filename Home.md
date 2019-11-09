@@ -242,6 +242,12 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
 
+## [System.Xml](https://docs.microsoft.com/dotnet/api/system.xml)
+
+### [XmlReader](https://docs.microsoft.com/dotnet/api/system.xml.xmlreader)
+
+### [XmlTextReader](https://docs.microsoft.com/dotnet/api/system.xml.xmltextreader)
+
 ## Implements [IDisposable](https://docs.microsoft.com/dotnet/api/system.idisposable)
 
 * [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region) ★
