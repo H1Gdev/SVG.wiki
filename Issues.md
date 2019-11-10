@@ -1,5 +1,6 @@
 https://github.com/vvvv/SVG/issues/604
 
+- ReadAttributeValue
 
 https://github.com/vvvv/SVG/issues/252
 
