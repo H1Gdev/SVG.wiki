@@ -3,6 +3,8 @@ GraphicsPath not disposed...
 
 struct-use-10-f.svg is write issue ?
 
+### Path
+Relative commands cannot be expressed in code.
 
 ### Mask
 
