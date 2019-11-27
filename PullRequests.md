@@ -6,6 +6,9 @@ struct-use-10-f.svg is write issue ?
 ### Path
 Relative commands cannot be expressed in code.
 
+* move ToAbsolute().
+* only convert in SvgPathBuilder.
+
 #### absolute
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
