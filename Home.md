@@ -165,6 +165,21 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 // -> completely horizontal and one width lines are blurred...
 ```
 
+## Svg.Pathing
+
+|Command|Class|
+|:-|:-|
+|`M`|`SvgMoveToSegment`|
+|`Z`|`SvgClosePathSegment`|
+|`L`|`SvgLineSegment`|
+|`H`|`SvgLineSegment`|
+|`V`|`SvgLineSegment`|
+|`C`|`SvgCubicCurveSegment`|
+|`S`|`SvgCubicCurveSegment`|
+|`Q`|`SvgQuadraticCurveSegment`|
+|`T`|`SvgQuadraticCurveSegment`|
+|`A`|`SvgArcSegment`|
+
 ## Svg.FilterEffects
 
 ### Elements
