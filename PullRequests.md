@@ -1,9 +1,4 @@
-GraphicsPath not disposed...
-
-
-struct-use-10-f.svg is write issue ?
-
-### Path
+### Paths
 Relative commands cannot be expressed in code.
 
 * move ToAbsolute().
@@ -25,8 +20,14 @@ Relative commands cannot be expressed in code.
 </svg>
 ```
 
-https://github.com/vvvv/SVG/pull/93
 
+
+
+
+GraphicsPath not disposed...
+
+
+struct-use-10-f.svg is write issue ?
 
 ### Mask
 
