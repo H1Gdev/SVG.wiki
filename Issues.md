@@ -1,9 +1,3 @@
-https://github.com/vvvv/SVG/issues/622
-
-```svg
-<svg id="xxx" width="250" height="200">
-```
-
 https://github.com/vvvv/SVG/issues/604
 
 - ReadAttributeValue
