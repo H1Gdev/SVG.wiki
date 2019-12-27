@@ -212,6 +212,8 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ## [System.Drawing](https://docs.microsoft.com/dotnet/api/system.drawing)
 
+GDI+(Graphics Device Interface +)
+
 ### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
 
 * Draw
