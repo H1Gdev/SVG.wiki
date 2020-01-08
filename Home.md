@@ -290,3 +290,9 @@ GDI+(Graphics Device Interface +)
 [dotnet/core](https://github.com/dotnet/core)
 
 * [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
+
+## .NET Standard
+
+[dotnet/standard](https://github.com/dotnet/standard)
+
+* [.NET Standard](https://docs.microsoft.com/dotnet/standard/net-standard)
