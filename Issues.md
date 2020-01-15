@@ -4,7 +4,7 @@ https://github.com/vvvv/SVG/issues/604
 
 https://github.com/vvvv/SVG/issues/252
 
-PointsToMove()
+Points
 
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
