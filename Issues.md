@@ -1,8 +1,3 @@
-https://github.com/vvvv/SVG/pull/640
-
-green line is more green ??
-
-
 https://github.com/vvvv/SVG/issues/604
 
 - ReadAttributeValue
