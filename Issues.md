@@ -6,6 +6,19 @@ https://github.com/vvvv/SVG/issues/252
 
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="200" version="1.1">
+<defs>
+<linearGradient id="gradient1">
+<stop offset="0" stop-opacity="0" />
+<stop offset="1" stop-opacity="1" />
+</linearGradient>
+</defs>
+<rect fill="url(#gradient1)" width="699" height="200" />
+</svg>
+```
+
+```svg
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="699" height="200" version="1.1">
 <defs>
 <linearGradient id="gradient1">
