@@ -1,12 +1,6 @@
-https://github.com/vvvv/SVG/issues/604
-
-- ReadAttributeValue
-
 https://github.com/vvvv/SVG/issues/252
 
-Points
-
-(OK)
+**(OK)**
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="200" version="1.1">
@@ -19,7 +13,7 @@ Points
 <rect fill="url(#gradient1)" width="699" height="200" />
 </svg>
 ```
-
+**(NG)**
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="200" version="1.1">
@@ -32,7 +26,20 @@ Points
 <rect fill="url(#gradient1)" width="699" height="200" />
 </svg>
 ```
+```svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="700" version="1.1">
+<defs>
+<linearGradient id="gradient1" x2="0%" y2="100%">
+<stop offset="0" stop-opacity="0" />
+<stop offset="1" stop-opacity="1" />
+</linearGradient>
+</defs>
+<rect fill="url(#gradient1)" width="200" height="699" />
+</svg>
+```
 
+**simple**
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="699" height="200" version="1.1">
@@ -47,6 +54,10 @@ Points
 <rect fill="url(#gradient1)" width="699" height="200" />
 </svg>
 ```
+
+https://github.com/vvvv/SVG/issues/604
+
+- ReadAttributeValue
 
 https://github.com/vvvv/SVG/issues/84
 
