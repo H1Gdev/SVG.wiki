@@ -1,5 +1,33 @@
 https://github.com/vvvv/SVG/issues/252
 
+```svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" version="1.1">
+<!-- https://docs.microsoft.com/dotnet/framework/wpf/graphics-multimedia/how-to-paint-an-area-with-a-linear-gradient -->
+<defs>
+<linearGradient id="diagonal" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0"    stop-color="yellow" />
+<stop offset="0.25" stop-color="red" />
+<stop offset="0.75" stop-color="blue" />
+<stop offset="1"    stop-color="limegreen" />
+</linearGradient>
+<linearGradient id="horizontal" x1="0" y1="0.5" x2="1" y2="0.5">
+<stop offset="0"    stop-color="yellow" />
+<stop offset="0.25" stop-color="red" />
+<stop offset="0.75" stop-color="blue" />
+<stop offset="1"    stop-color="limegreen" />
+</linearGradient>
+<linearGradient id="vertical" x1="0.5" y1="0" x2="0.5" y2="1">
+<stop offset="0"    stop-color="yellow" />
+<stop offset="0.25" stop-color="red" />
+<stop offset="0.75" stop-color="blue" />
+<stop offset="1"    stop-color="limegreen" />
+</linearGradient>
+</defs>
+<rect fill="url(#diagonal)" width="200" height="100" />
+</svg>
+```
+
 **(OK)**
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
