@@ -302,6 +302,8 @@ GDI+(Graphics Device Interface +)
 * [nunit/nunit](https://github.com/nunit/nunit)
 * [nunit/nunit3-vs-adapter](https://github.com/nunit/nunit3-vs-adapter)
 
-### Tests
+### Directory
 
-* [Environment.CurrentDirectory](https://docs.microsoft.com/dotnet/api/system.environment.currentdirectory) vs. `TestContext.TestDirectory` vs. `TestContext.WorkDirectory`
+* [Environment.CurrentDirectory](https://docs.microsoft.com/dotnet/api/system.environment.currentdirectory)
+* `TestContext.TestDirectory`
+* `TestContext.WorkDirectory`
