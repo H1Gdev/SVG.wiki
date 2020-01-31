@@ -1,8 +1,3 @@
-write visibility issue.(like Displayable)
-
-https://www.w3.org/TR/SVG11/painting.html#VisibilityProperty
-
-
 https://github.com/vvvv/SVG/issues/252
 
 https://github.com/vvvv/SVG/pull/93
