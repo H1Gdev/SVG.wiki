@@ -2,6 +2,8 @@ https://github.com/vvvv/SVG/issues/252
 
 https://github.com/vvvv/SVG/pull/93
 
+https://hugogiraudel.com/2013/02/04/css-gradients/
+
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" version="1.1">
