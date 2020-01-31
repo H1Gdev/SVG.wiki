@@ -1,4 +1,5 @@
-write visibility issue.
+write visibility issue.(like Displayable)
+
 https://www.w3.org/TR/SVG11/painting.html#VisibilityProperty
 
 
