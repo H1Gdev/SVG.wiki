@@ -1,3 +1,9 @@
+gaussian
+
+* negative
+* zero
+* more two
+
 https://github.com/vvvv/SVG/issues/252
 
 https://github.com/vvvv/SVG/pull/93
