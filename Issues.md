@@ -3,6 +3,7 @@ gaussian
 * negative
 * zero
 * more two
+* filter effect error policy(throw exception and output original)
 
 https://github.com/vvvv/SVG/issues/604
 
