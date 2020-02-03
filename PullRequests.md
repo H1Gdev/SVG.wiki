@@ -3,6 +3,8 @@
 * path
 * "-" delimit
 
+Not need `DefaultValue`.
+
 ### Paths
 Relative commands cannot be expressed in code.
 
