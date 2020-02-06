@@ -6,6 +6,7 @@
 Not need `DefaultValue`.
 
 * `SvgCoordinateUnitsConverter` -> `Inherit`...
+* `SvgFontWeightConverter` `TODO`
 
 ### Paths
 Relative commands cannot be expressed in code.
