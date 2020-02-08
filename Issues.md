@@ -1,17 +1,3 @@
-https://github.com/vvvv/SVG/issues/252
-
-memo
-```
-points[0].X = 349.5
-points[1].X = 349.499939
-
-dx = -6.10351563E-05		-0.0000610351563
-dy = -200
-
-Math.Round(dx, 4) = -0.0001
-Math.Round(dy, 4) = -200
-```
-
 gaussian
 
 * negative
