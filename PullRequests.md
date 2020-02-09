@@ -1,8 +1,5 @@
 ### EnumConverters
 
-* path
-* "-" delimit
-
 Not need `DefaultValue`.
 
 * `SvgCoordinateUnitsConverter` -> `Inherit`...
