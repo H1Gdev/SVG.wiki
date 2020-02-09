@@ -4,6 +4,7 @@ Not need `DefaultValue`.
 
 * `SvgCoordinateUnitsConverter` -> `Inherit`...
 * `SvgFontWeightConverter` `TODO`
+* SvgPatternServer
 
 ### Paths
 Relative commands cannot be expressed in code.
