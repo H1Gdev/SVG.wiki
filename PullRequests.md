@@ -6,6 +6,18 @@ Not need `DefaultValue`.
 * `SvgFontWeightConverter` `TODO`
 * SvgPatternServer
 
+#484
+#486
+#577
+#599
+
+```cs
+SvgDocument.Draw
+this.Overflow = SvgOverflow.Auto;
+
+Visible ??
+```
+
 ### Paths
 Relative commands cannot be expressed in code.
 
