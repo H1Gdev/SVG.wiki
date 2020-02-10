@@ -17,6 +17,8 @@ this.Overflow = SvgOverflow.Auto;
 
 Visible ??
 ```
+#112
+#96
 
 ### Paths
 Relative commands cannot be expressed in code.
