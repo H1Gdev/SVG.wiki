@@ -20,6 +20,22 @@ Visible ??
 #112
 #96
 
+```svg
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="220" height="220">
+<circle cx="110" cy="110" r="100" stroke="black" stroke-width="1" fill="navy" />
+<circle cx="110" cy="110" r="90"  stroke="black" stroke-width="1" fill="blue" />
+<circle cx="110" cy="110" r="80"  stroke="black" stroke-width="1" fill="cyan" />
+<circle cx="110" cy="110" r="70"  stroke="black" stroke-width="1" fill="springgreen" />
+<circle cx="110" cy="110" r="60"  stroke="black" stroke-width="1" fill="lime" />
+<circle cx="110" cy="110" r="50"  stroke="black" stroke-width="1" fill="yellow" />
+<circle cx="110" cy="110" r="40"  stroke="black" stroke-width="1" fill="orange" />
+<circle cx="110" cy="110" r="30"  stroke="black" stroke-width="1" fill="red" />
+<circle cx="110" cy="110" r="20"  stroke="black" stroke-width="1" fill="magenta" />
+<circle cx="110" cy="110" r="10"  stroke="black" stroke-width="1" fill="darkmagenta" />
+</svg>
+```
+
 ### Paths
 Relative commands cannot be expressed in code.
 
