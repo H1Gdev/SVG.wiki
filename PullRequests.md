@@ -1,24 +1,11 @@
-### EnumConverters
+### Attribute
 
-Not need `DefaultValue`.
-
-* `SvgCoordinateUnitsConverter` -> `Inherit`...
-* `SvgFontWeightConverter` `TODO`
-* SvgPatternServer
-
-#484
-#486
-#577
-#599
-
+Only `Draw` method in `SvgDocument`.
+Set attribute property...
 ```cs
-SvgDocument.Draw
 this.Overflow = SvgOverflow.Auto;
-
-Visible ??
 ```
-#112
-#96
+#112, #96
 
 ```svg
 <?xml version="1.0" encoding="utf-8"?>
