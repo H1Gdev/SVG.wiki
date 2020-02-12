@@ -120,6 +120,8 @@ public RectangleF Bounds { get; }
 |`SvgPaintServerFactory`|color|
 |`SvgPathBuilder`|path data|
 
+* do not use [EnumConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.enumconverter).
+
 #### SvgPaintServer
 
 |`SvgElement`||||||
