@@ -315,3 +315,7 @@ GDI+(Graphics Device Interface +)
 * [Environment.CurrentDirectory](https://docs.microsoft.com/dotnet/api/system.environment.currentdirectory)
 * `TestContext.TestDirectory`
 * `TestContext.WorkDirectory`
+
+## Windows Forms
+## Windows Presentation Foundation (WPF)
+## Universal Windows Platform (UWP)
