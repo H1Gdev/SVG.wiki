@@ -5,7 +5,8 @@ Set attribute property...
 ```cs
 this.Overflow = SvgOverflow.Auto;
 ```
-#112, #96
+- Add #112, and #96.
+- 
 
 ### Paths
 Relative commands cannot be expressed in code.
