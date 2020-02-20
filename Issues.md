@@ -1,3 +1,18 @@
+https://github.com/vvvv/SVG/issues/440
+
+### crop
+```cs
+using (var image = new Bitmap(100, 100))
+{
+using (var g = Graphics.FromImage(image))
+{
+    g.TranslateTransform(-50, -50);
+    svgDoc.Draw(g);
+}
+image.Save(Path.Combine(outputDir, "image.png"));
+}
+```
+
 https://github.com/vvvv/SVG/issues/675
 
 https://github.com/vvvv/SVG/issues/541#issuecomment-518098717
