@@ -93,6 +93,7 @@ public RectangleF Bounds { get; }
 * Load
 	* Open
 	* FromSvg
+		* FlushStyles
 * Render
 	* Draw
 		* Render
