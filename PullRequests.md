@@ -1,13 +1,3 @@
-### Attribute
-
-Only `Draw` method in `SvgDocument`.
-Set attribute property...
-```cs
-this.Overflow = SvgOverflow.Auto;
-```
-- Add #112(#96), #120.
-- Remove #171.(Remain only Overflow...)
-
 ### Paths
 Relative commands cannot be expressed in code.
 
