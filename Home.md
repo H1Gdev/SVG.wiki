@@ -95,6 +95,7 @@ public RectangleF Bounds { get; }
 	* FromSvg
 * Render
 	* Draw
+		* Render
 * Save
 	* Write
 
