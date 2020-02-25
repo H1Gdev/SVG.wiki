@@ -1,3 +1,7 @@
+https://github.com/vvvv/SVG/issues/674
+
+210mm x 297mm -> 794 x 1123
+
 https://github.com/vvvv/SVG/issues/675
 
 https://github.com/vvvv/SVG/issues/541#issuecomment-518098717
