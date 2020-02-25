@@ -4,6 +4,8 @@ https://github.com/vvvv/SVG/issues/674
 
 210mm x 297mm -> 793.7008 x 1120.62988 (\<rect\>)
 
+\<flowRoot\>, \<flowRegion\>, \<flowPara\> (SVG 1.2 draft -> SVG2 delete ??)
+
 https://github.com/vvvv/SVG/issues/675
 
 https://github.com/vvvv/SVG/issues/541#issuecomment-518098717
