@@ -1,8 +1,8 @@
 https://github.com/vvvv/SVG/issues/674
 
-210mm x 297mm -> 794 x 1123
+210mm x 297mm -> 794 x 1123 (/<svg/>
 
-210mm x 297mm -> 793.7008 x 1120.62988
+210mm x 297mm -> 793.7008 x 1120.62988 (/<rect/>)
 
 https://github.com/vvvv/SVG/issues/675
 
