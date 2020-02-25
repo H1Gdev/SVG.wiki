@@ -5,6 +5,10 @@ Scalable Vector Graphics
 * File extension is `.svg`.
 * MIME type is `image/svg+xml`.
 
+* File extension is `.svgz`.
+* MIME type is `image/svg+xml`.
+* Encoding is `gzip`.
+
 ## W3C
 
 [Latest version](https://www.w3.org/TR/SVG/)
