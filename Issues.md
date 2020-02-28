@@ -1,37 +1,3 @@
-https://github.com/vvvv/SVG/issues/675
-
-https://github.com/vvvv/SVG/issues/541#issuecomment-518098717
-
-Extensions.cs
-
-```svg
-<?xml version="1.0" encoding="utf-8"?>
-<svg
-  viewBox="0 0 200 200"
-  xmlns="http://www.w3.org/2000/svg"
-  xmlns:xlink="http://www.w3.org/1999/xlink">
-  <g>
-    <defs>
-      <text id="text1">Text</text>
-    </defs>
-  </g>
-  <use xlink:href="#text1" x="50" y="120" font-size="48" />
-</svg>
-```
-
-```xml
-<svg>
-  <g>
-    <defs>
-      <text />
-    </defs>
-  </g>
-  <use />
-</svg>
-```
-
-cannot up-to Parent.
-
 gaussian
 
 * negative
