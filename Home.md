@@ -320,6 +320,7 @@ GDI+(Graphics Device Interface +)
 ### Directory
 
 * [Environment.CurrentDirectory](https://docs.microsoft.com/dotnet/api/system.environment.currentdirectory)
+* [Directory.GetCurrentDirectory()](https://docs.microsoft.com/dotnet/api/system.io.directory.getcurrentdirectory)
 * `TestContext.TestDirectory`
 * `TestContext.WorkDirectory`
 
