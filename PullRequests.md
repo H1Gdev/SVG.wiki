@@ -24,7 +24,7 @@ Relative commands cannot be expressed in code.
 
 
 
-GraphicsPath not disposed...
+`GraphicsPath`, `PrivateFontCollection` not disposed...
 
 
 struct-use-10-f.svg is write issue ?
