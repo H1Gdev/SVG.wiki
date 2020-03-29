@@ -2,6 +2,8 @@
 
 font-family `+`
 
+https://www.w3.org/TR/css-fonts-3/#font-family-prop
+
 ### Paths
 Relative commands cannot be expressed in code.
 
