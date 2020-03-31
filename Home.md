@@ -272,7 +272,15 @@ GDI+(Graphics Device Interface +)
 
 ### [XmlReader](https://docs.microsoft.com/dotnet/api/system.xml.xmlreader)
 
-### [XmlTextReader](https://docs.microsoft.com/dotnet/api/system.xml.xmltextreader)
+#### [XmlReaderSettings](https://docs.microsoft.com/dotnet/api/system.xml.xmlreadersettings)
+
+### ~~[XmlTextReader](https://docs.microsoft.com/dotnet/api/system.xml.xmltextreader)~~
+
+### [XmlWriter](https://docs.microsoft.com/dotnet/api/system.xml.xmlwriter)
+
+#### [XmlWriterSettings](https://docs.microsoft.com/dotnet/api/system.xml.xmlwritersettings)
+
+### ~~[XmlTextWriter](https://docs.microsoft.com/dotnet/api/system.xml.xmltextwriter)~~
 
 ## Implements [IDisposable](https://docs.microsoft.com/dotnet/api/system.idisposable)
 
