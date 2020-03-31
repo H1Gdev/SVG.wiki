@@ -291,6 +291,7 @@ GDI+(Graphics Device Interface +)
 * [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
 * [ImageAttributes](https://docs.microsoft.com/dotnet/api/system.drawing.imaging.imageattributes)
 * [StringFormat](https://docs.microsoft.com/dotnet/api/system.drawing.stringformat)
+* [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
 
 # .NET
 
