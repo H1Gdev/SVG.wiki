@@ -1,3 +1,13 @@
+### Font
+
+- PrivateFontCollection
+	- https://github.com/vvvv/SVG/blob/40600c77bbd93c173694dbe14dfa7ff5ddb337e1/Source/SvgElementStyle.cs#L473
+		- leak...
+	- https://github.com/vvvv/SVG/blob/a5c35959592fc1c2696312fa630f72dfdb8d1b5c/Source/SvgFontManager.cs#L42
+		- has no meaning...
+- InstalledFontCollection
+	- do not create.
+
 ### CSS
 
 font-family `+`
