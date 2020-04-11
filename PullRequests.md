@@ -7,6 +7,8 @@
 		- has no meaning...
 - InstalledFontCollection
 	- do not create.
+- Svg.Text.FontFamily
+	- define but not use.
 
 ### CSS
 
