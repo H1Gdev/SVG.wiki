@@ -9,6 +9,7 @@
 	- do not create.
 - Svg.Text.FontFamily
 	- define but not use.
+- FontFamily is not disposed.
 
 ### CSS
 
