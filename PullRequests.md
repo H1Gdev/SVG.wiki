@@ -11,6 +11,7 @@
 	- define but not use.
 - FontFamily is not disposed.
 - What is `FontDefns` in `SvgDocument` ? (#333)
+- Add Localized (#706)
 
 ### CSS
 
