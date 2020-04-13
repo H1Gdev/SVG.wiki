@@ -10,7 +10,7 @@
 - Svg.Text.FontFamily
 	- define but not use.
 - FontFamily is not disposed.
-- What is `_fontDefns` ?
+- What is `FontDefns` in `SvgDocument` ? (#333)
 
 ### CSS
 
