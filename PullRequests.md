@@ -1,5 +1,7 @@
 ### Font
 
+#### Issues
+
 - PrivateFontCollection
 	- https://github.com/vvvv/SVG/blob/40600c77bbd93c173694dbe14dfa7ff5ddb337e1/Source/SvgElementStyle.cs#L473
 		- leak...
@@ -13,6 +15,13 @@
 - What is `FontDefns` in `SvgDocument` ? ([#333](https://github.com/vvvv/SVG/pull/333))
 - Add Localized ([#706](https://github.com/vvvv/SVG/pull/706))
 - Remove `FontLoaderCallback` ([#414](https://github.com/vvvv/SVG/pull/414))
+
+#### Purposes
+
+- Manage `PrivateFontCollection`.
+- Dispose `PrivateFontCollection`.
+- Dispose `FontFamily`.
+- Expand `LocalizedFamilyNames`.
 
 ### CSS
 
