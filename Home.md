@@ -228,6 +228,13 @@ GDI+(Graphics Device Interface +)
 * Draw
 * Fill
 
+#### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics) vs. [TextRenderer](https://docs.microsoft.com/dotnet/api/system.windows.forms.textrenderer)
+
+|Class|Interface|.NET Framework|[SetCompatibleTextRenderingDefault](https://docs.microsoft.com/dotnet/api/system.windows.forms.application.setcompatibletextrenderingdefault)|[UseCompatibleTextRendering](https://docs.microsoft.com/dotnet/api/system.windows.forms.label.usecompatibletextrendering)|
+|:-:|:-:|:-:|:-:|:-:|
+|[Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)|GDI+|1.1 -|true|true|
+|[TextRenderer](https://docs.microsoft.com/dotnet/api/system.windows.forms.textrenderer)|GDI|2.0 -|false|false|
+
 ### [ColorTranslator](https://docs.microsoft.com/dotnet/api/system.drawing.colortranslator)
 
 * LightGr**a**y is LightGr**e**y
