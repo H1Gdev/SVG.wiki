@@ -10,8 +10,9 @@
 - Svg.Text.FontFamily
 	- define but not use.
 - FontFamily is not disposed.
-- What is `FontDefns` in `SvgDocument` ? (#333)
-- Add Localized (#706)
+- What is `FontDefns` in `SvgDocument` ? ([#333](https://github.com/vvvv/SVG/pull/333))
+- Add Localized ([#706](https://github.com/vvvv/SVG/pull/706))
+- Remove `FontLoaderCallback` ([#414](https://github.com/vvvv/SVG/pull/414))
 
 ### CSS
 
