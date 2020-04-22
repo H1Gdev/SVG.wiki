@@ -2,21 +2,21 @@
 
 Scalable Vector Graphics
 
-* svg
-	* File extension is `.svg`.
-	* MIME type is `image/svg+xml`.
-* svgz
-	* File extension is `.svgz`.
-	* MIME type is `image/svg+xml`.
-	* Encoding is `gzip`.
+- svg
+	- File extension is `.svg`.
+	- MIME type is `image/svg+xml`.
+- svgz
+	- File extension is `.svgz`.
+	- MIME type is `image/svg+xml`.
+	- Encoding is `gzip`.
 
 ## W3C
 
 [Latest version](https://www.w3.org/TR/SVG/)
 
-* [SVG 2](https://www.w3.org/TR/SVG2/)
-* [SVG 1.1 (Second Edition)](https://www.w3.org/TR/SVG11/)
-* [SVG 1.0](https://www.w3.org/TR/SVG10/)
+- [SVG 2](https://www.w3.org/TR/SVG2/)
+- [SVG 1.1 (Second Edition)](https://www.w3.org/TR/SVG11/)
+- [SVG 1.0](https://www.w3.org/TR/SVG10/)
 
 ## MDN
 
@@ -24,7 +24,7 @@ Scalable Vector Graphics
 
 ## Software
 
-* [Inkscape](https://inkscape.org/)
+- [Inkscape](https://inkscape.org/)
 
 # [SVG](https://github.com/vvvv/SVG)
 
@@ -95,15 +95,15 @@ public RectangleF Bounds { get; }
 
 #### SvgDocument
 
-* Load
-	* Open
-	* FromSvg
-		* FlushStyles
-* Render
-	* Draw
-		* Render
-* Save
-	* Write
+- Load
+	- Open
+	- FromSvg
+		- FlushStyles
+- Render
+	- Draw
+		- Render
+- Save
+	- Write
 
 #### SvgElementFactory
 
@@ -127,7 +127,7 @@ public RectangleF Bounds { get; }
 |`SvgPaintServerFactory`|color|
 |`SvgPathBuilder`|path data|
 
-* do not use [EnumConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.enumconverter).
+- do not use [EnumConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.enumconverter).
 
 #### SvgPaintServer
 
@@ -153,8 +153,8 @@ public RectangleF Bounds { get; }
 
 #### SvgRenderer
 
-* Implement `IGraphicsProvider` and `ISvgRenderer`.
-* Has `Graphics`.
+- Implement `IGraphicsProvider` and `ISvgRenderer`.
+- Has `Graphics`.
 
 ##### `Graphics` settings
 
@@ -207,15 +207,15 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ### CSS
 
-* [ExCSS](https://github.com/TylerBrinks/ExCSS)
-* [Fizzler](https://github.com/atifaziz/Fizzler)
-	* like functional. 
+- [ExCSS](https://github.com/TylerBrinks/ExCSS)
+- [Fizzler](https://github.com/atifaziz/Fizzler)
+	- like functional. 
 
 ## [System.ComponentModel](https://docs.microsoft.com/dotnet/api/system.componentmodel)
 
 ### [TypeConverter](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverter)
 
-* If `destinationType` is [string](https://docs.microsoft.com/dotnet/api/system.string), `CanConvertTo` always returns true and `ConvertTo` calls [ToString](https://docs.microsoft.com/dotnet/api/system.object.tostring).
+- If `destinationType` is [string](https://docs.microsoft.com/dotnet/api/system.string), `CanConvertTo` always returns true and `ConvertTo` calls [ToString](https://docs.microsoft.com/dotnet/api/system.object.tostring).
 
 ### [TypeConverterAttribute](https://docs.microsoft.com/dotnet/api/system.componentmodel.typeconverterattribute)
 
@@ -225,8 +225,8 @@ GDI+(Graphics Device Interface +)
 
 ### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
 
-* Draw
-* Fill
+- Draw
+- Fill
 
 #### [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics) vs. [TextRenderer](https://docs.microsoft.com/dotnet/api/system.windows.forms.textrenderer)
 
@@ -237,7 +237,7 @@ GDI+(Graphics Device Interface +)
 
 ### [ColorTranslator](https://docs.microsoft.com/dotnet/api/system.drawing.colortranslator)
 
-* LightGr**a**y is LightGr**e**y
+- LightGr**a**y is LightGr**e**y
 
 ### [Brush](https://docs.microsoft.com/dotnet/api/system.drawing.brush)
 
@@ -247,7 +247,7 @@ GDI+(Graphics Device Interface +)
 
 #### [TextureBrush](https://docs.microsoft.com/dotnet/api/system.drawing.texturebrush)
 
-* Origin is `Graphics` (0, 0).
+- Origin is `Graphics` (0, 0).
 
 ### [Pen](https://docs.microsoft.com/dotnet/api/system.drawing.pen)
 
@@ -255,15 +255,15 @@ GDI+(Graphics Device Interface +)
 
 ### [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region)
 
-* Graphics shape
+- Graphics shape
 
 ## [System.Drawing.Drawing2D](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d)
 
 ### [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath)
 
-* `GetBounds()`
-	* `GetBounds()` is readonly. (returns Bounds copied.)
-	* Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
+- `GetBounds()`
+	- `GetBounds()` is readonly. (returns Bounds copied.)
+	- Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
 
 ### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 
@@ -291,22 +291,22 @@ GDI+(Graphics Device Interface +)
 
 ## Implements [IDisposable](https://docs.microsoft.com/dotnet/api/system.idisposable)
 
-* [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region) ★
-* [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath) ★
-* [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
-* [Image](https://docs.microsoft.com/dotnet/api/system.drawing.image)
-* [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
-* [ImageAttributes](https://docs.microsoft.com/dotnet/api/system.drawing.imaging.imageattributes)
-* [StringFormat](https://docs.microsoft.com/dotnet/api/system.drawing.stringformat)
-* [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
+- [Region](https://docs.microsoft.com/dotnet/api/system.drawing.region) ★
+- [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath) ★
+- [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
+- [Image](https://docs.microsoft.com/dotnet/api/system.drawing.image)
+- [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
+- [ImageAttributes](https://docs.microsoft.com/dotnet/api/system.drawing.imaging.imageattributes)
+- [StringFormat](https://docs.microsoft.com/dotnet/api/system.drawing.stringformat)
+- [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
 
 # .NET
 
 [Download .NET](https://dotnet.microsoft.com/download)
 
 [Target frameworks](https://docs.microsoft.com/dotnet/standard/frameworks)
-* [Supported target framework versions](https://docs.microsoft.com/dotnet/standard/frameworks#supported-target-framework-versions)
-* [How to specify target frameworks](https://docs.microsoft.com/dotnet/standard/frameworks#how-to-specify-target-frameworks)
+- [Supported target framework versions](https://docs.microsoft.com/dotnet/standard/frameworks#supported-target-framework-versions)
+- [How to specify target frameworks](https://docs.microsoft.com/dotnet/standard/frameworks#how-to-specify-target-frameworks)
 
 [microsoft/dotnet](https://github.com/microsoft/dotnet)
 
@@ -318,13 +318,13 @@ GDI+(Graphics Device Interface +)
 
 [dotnet/core](https://github.com/dotnet/core)
 
-* [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
+- [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
 
 ## .NET Standard
 
 [dotnet/standard](https://github.com/dotnet/standard)
 
-* [.NET Standard](https://docs.microsoft.com/dotnet/standard/net-standard)
+- [.NET Standard](https://docs.microsoft.com/dotnet/standard/net-standard)
 
 ## [NUnit](https://nunit.org/)
 
