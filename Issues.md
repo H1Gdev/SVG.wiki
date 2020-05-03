@@ -1,11 +1,3 @@
-https://github.com/vvvv/SVG/issues/707
-
-```cs
-var xmlDocument = new XmlDocument();
-xmlDocument.Load(openSvgFile.FileName);
-var svgDoc = SvgDocument.Open(xmlDocument);
-```
-
 gaussian
 
 * negative
