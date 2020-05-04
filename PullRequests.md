@@ -30,7 +30,7 @@ Relative commands cannot be expressed in code.
 
 
 
-`GraphicsPath`, `PrivateFontCollection` not disposed...
+`GraphicsPath` not disposed...
 
 
 struct-use-10-f.svg is write issue ?
