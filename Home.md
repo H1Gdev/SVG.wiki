@@ -99,6 +99,8 @@ public RectangleF Bounds { get; }
 	- Open
 	- FromSvg
 		- FlushStyles
+- Set
+	- BaseUri (if needed.)
 - Render
 	- Draw
 		- Render
