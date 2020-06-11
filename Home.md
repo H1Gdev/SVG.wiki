@@ -96,16 +96,16 @@ public RectangleF Bounds { get; }
 #### SvgDocument
 
 - Load
-	- Open
-	- FromSvg
-		- FlushStyles
+	- `Open`
+	- `FromSvg`
+		- `FlushStyles`
 - Set
-	- BaseUri (if needed.)
+	- `BaseUri` (if needed.)
 - Render
-	- Draw
-		- Render
+	- `Draw`
+		- `Render`
 - Save
-	- Write
+	- `Write`
 
 #### SvgElementFactory
 
