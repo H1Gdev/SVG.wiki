@@ -8,8 +8,12 @@ https://github.com/vvvv/SVG/pull/721
 `SvgStyleElement`
 https://www.w3.org/TR/SVG11/styling.html#StyleElement
 
-\<?xml-stylesheet type="text/css"?\>
 https://www.w3.org/TR/SVG11/styling.html#StylingWithCSS
+\<?xml-stylesheet type="text/css"?\>
+
+https://www.w3.org/TR/SVG11/styling.html#StylingWithXSL
+
+- not supported Chrome
 
 gaussian
 
