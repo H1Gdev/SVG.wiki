@@ -1,3 +1,11 @@
+https://github.com/vvvv/SVG/pull/721
+
+\<style\>
+`SvgUnknownElement`
+
+`SvgStyleElement`
+https://www.w3.org/TR/SVG11/styling.html#StyleElement
+
 gaussian
 
 * negative
