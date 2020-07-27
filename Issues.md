@@ -15,6 +15,8 @@ https://www.w3.org/TR/SVG11/styling.html#StylingWithXSL
 
 - not supported Chrome
 
+unused `ExternalCSSHref` property...
+
 gaussian
 
 * negative
