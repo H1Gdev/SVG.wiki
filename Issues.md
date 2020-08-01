@@ -1,3 +1,10 @@
+https://github.com/vvvv/SVG/issues/755
+
+```cs
+ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls | SecurityProtocolType.Tls11 | SecurityProtocolType.Tls12;
+```
+
+
 https://github.com/vvvv/SVG/pull/721
 
 ### styles
