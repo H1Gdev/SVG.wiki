@@ -3,12 +3,12 @@
 Scalable Vector Graphics
 
 - svg
-	- File extension is `.svg`.
-	- MIME type is `image/svg+xml`.
+  - File extension is `.svg`.
+  - MIME type is `image/svg+xml`.
 - svgz
-	- File extension is `.svgz`.
-	- MIME type is `image/svg+xml`.
-	- Encoding is `gzip`.
+  - File extension is `.svgz`.
+  - MIME type is `image/svg+xml`.
+  - Encoding is `gzip`.
 
 ## W3C
 
@@ -96,16 +96,16 @@ public RectangleF Bounds { get; }
 #### SvgDocument
 
 - Load
-	- `Open`
-	- `FromSvg`
-		- `FlushStyles`
+  - `Open`
+  - `FromSvg`
+    - `FlushStyles`
 - Set
-	- `BaseUri` (if needed.)
+  - `BaseUri` (if needed.)
 - Render
-	- `Draw`
-		- `Render`
+  - `Draw`
+    - `Render`
 - Save
-	- `Write`
+  - `Write`
 
 #### SvgElementFactory
 
@@ -264,8 +264,8 @@ GDI+(Graphics Device Interface +)
 ### [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath)
 
 - `GetBounds()`
-	- `GetBounds()` is readonly. (returns Bounds copied.)
-	- Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
+  - `GetBounds()` is readonly. (returns Bounds copied.)
+  - Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
 
 ### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 
