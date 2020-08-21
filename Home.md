@@ -211,7 +211,7 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 - [ExCSS](https://github.com/TylerBrinks/ExCSS)
 - [Fizzler](https://github.com/atifaziz/Fizzler)
-	- like functional. 
+  - like functional. 
 
 ## [System.ComponentModel](https://docs.microsoft.com/dotnet/api/system.componentmodel)
 
