@@ -64,6 +64,18 @@ rootCommand.Handler = CommandHandler.Create<string>((arg) => { /* do something *
 
 - use `defaultValue` or `getDefaultValue`
 
+#### Parse value
+
+```cs
+new Option<int>(
+    "--int-option",
+    parseArgument: result => {
+        return result.Tokens.Count > 0 ? int.Parse(result.Tokens[0].Value) : 100;
+    },
+    isDefault: true // true: call if option is omitted, false: otherwise
+),
+```
+
 #### Version
 
 ##### Customization
