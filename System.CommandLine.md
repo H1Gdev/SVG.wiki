@@ -46,7 +46,7 @@ var rootCommand = new RootCommand()
 };
 ```
 
-### Argument
+### Argument ([System.CommandLine.Argument<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Argument%7BT%7D.cs))
 
 ```cs
 var rootCommand = new RootCommand()
@@ -56,9 +56,13 @@ var rootCommand = new RootCommand()
 rootCommand.Handler = CommandHandler.Create<string>((arg) => { /* do something */ });
 ```
 
-### Option
+### Option ([System.CommandLine.Option<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Option%7BT%7D.cs))
 
 - `Option<bool>` is set to `true` if Option exists, `false` otherwise. 
+
+#### Default value
+
+- use `defaultValue` or `getDefaultValue`
 
 #### Version
 
