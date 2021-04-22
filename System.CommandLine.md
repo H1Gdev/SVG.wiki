@@ -45,3 +45,19 @@ var rootCommand = new RootCommand()
     child1,
 };
 ```
+
+### Cancelable
+
+```cs
+rootCommand.Handler = CommandHandler.Create((CancellationToken token) =>
+{
+    try
+    {
+        // ...
+
+        token.ThrowIfCancellationRequested();
+    }
+    catch (OperationCanceledException) { /* canceled */ }
+    return 0;
+});
+```
