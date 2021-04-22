@@ -1,0 +1,47 @@
+# [System.CommandLine](https://github.com/dotnet/command-line-api)
+
+- [![Nuget](https://img.shields.io/nuget/v/System.CommandLine.svg)](https://nuget.org/packages/System.CommandLine)
+
+## Sample
+
+### Main
+
+- Synchronous
+
+```cs
+static int Main(string[] args)
+{
+    var rootCommand = new RootCommand();
+    // ...
+    return rootCommand.InvokeAsync(args).Result;
+}
+```
+
+- Asynchronous
+
+```cs
+static async Task Main(string[] args)
+{
+    var rootCommand = new RootCommand();
+    // ...
+    await rootCommand.InvokeAsync(args);
+}
+```
+
+### Subcommand
+
+- [docs](https://github.com/dotnet/command-line-api/blob/main/docs/How-To.md#add-a-subcommand-or-verb)
+
+- Practical style
+
+```cs
+var child0 = new Command("child0");
+child0.Handler = CommandHandler.Create(() => { /* do something in subcommand */ });
+var child1 = new Command("child1");
+child1.Handler = CommandHandler.Create(() => { /* do something in subcommand */ });
+var rootCommand = new RootCommand()
+{
+    child0,
+    child1,
+};
+```
