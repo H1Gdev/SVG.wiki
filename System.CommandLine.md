@@ -50,6 +50,19 @@ var rootCommand = new RootCommand()
 
 - `Option<bool>` is set to `true` if Option exists, `false` otherwise. 
 
+### Version
+
+#### Customization
+
+```cs
+using System.Reflection;
+
+[assembly: AssemblyInformationalVersion("0.1.0 beta")]
+```
+```.csproj
+<GenerateAssemblyInformationalVersionAttribute>false</GenerateAssemblyInformationalVersionAttribute>
+```
+
 ### Cancelable
 
 ```cs
