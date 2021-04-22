@@ -28,7 +28,7 @@ Scalable Vector Graphics
 
 # [SVG](https://github.com/vvvv/SVG)
 
-[NuGet](https://www.nuget.org/packages/Svg/)
+[![NuGet version](https://badge.fury.io/nu/svg.svg)](https://badge.fury.io/nu/svg)
 
 ## Svg
 
