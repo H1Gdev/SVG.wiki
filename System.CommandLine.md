@@ -46,13 +46,23 @@ var rootCommand = new RootCommand()
 };
 ```
 
+### Argument
+
+```cs
+var rootCommand = new RootCommand()
+{
+    new Argument<string>("arg"),
+};
+rootCommand.Handler = CommandHandler.Create<string>((arg) => { /* do something */ });
+```
+
 ### Option
 
 - `Option<bool>` is set to `true` if Option exists, `false` otherwise. 
 
-### Version
+#### Version
 
-#### Customization
+##### Customization
 
 ```cs
 using System.Reflection;
