@@ -6,7 +6,7 @@
 
 ### Main
 
-- Synchronous
+#### Synchronous
 
 ```cs
 static int Main(string[] args)
@@ -17,7 +17,7 @@ static int Main(string[] args)
 }
 ```
 
-- Asynchronous
+#### Asynchronous
 
 ```cs
 static async Task Main(string[] args)
@@ -32,7 +32,7 @@ static async Task Main(string[] args)
 
 - [docs](https://github.com/dotnet/command-line-api/blob/main/docs/How-To.md#add-a-subcommand-or-verb)
 
-- Practical style
+#### Practical style
 
 ```cs
 var child0 = new Command("child0");
@@ -61,3 +61,5 @@ rootCommand.Handler = CommandHandler.Create((CancellationToken token) =>
     return 0;
 });
 ```
+- [Cancellation in Managed Threads](https://docs.microsoft.com/dotnet/standard/threading/cancellation-in-managed-threads)
+
