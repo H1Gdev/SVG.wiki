@@ -1,6 +1,6 @@
 # [System.CommandLine](https://github.com/dotnet/command-line-api)
 
-- [![Nuget](https://img.shields.io/nuget/v/System.CommandLine.svg)](https://nuget.org/packages/System.CommandLine)
+[![Nuget](https://img.shields.io/nuget/v/System.CommandLine.svg)](https://nuget.org/packages/System.CommandLine)
 
 ## Sample
 
