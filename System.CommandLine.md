@@ -2,11 +2,9 @@
 
 [![Nuget](https://img.shields.io/nuget/v/System.CommandLine.svg)](https://nuget.org/packages/System.CommandLine)
 
-## Sample
+## Main
 
-### Main
-
-#### Synchronous
+### Synchronous
 
 ```cs
 static int Main(string[] args)
@@ -17,7 +15,7 @@ static int Main(string[] args)
 }
 ```
 
-#### Asynchronous
+### Asynchronous
 
 ```cs
 static async Task Main(string[] args)
@@ -28,11 +26,11 @@ static async Task Main(string[] args)
 }
 ```
 
-### Subcommand
+## Subcommand
 
 - [docs](https://github.com/dotnet/command-line-api/blob/main/docs/How-To.md#add-a-subcommand-or-verb)
 
-#### Practical style
+### Practical style
 
 ```cs
 var child0 = new Command("child0");
@@ -46,7 +44,7 @@ var rootCommand = new RootCommand()
 };
 ```
 
-### Argument ([System.CommandLine.Argument<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Argument%7BT%7D.cs))
+## Argument ([System.CommandLine.Argument<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Argument%7BT%7D.cs))
 
 ```cs
 var rootCommand = new RootCommand()
@@ -56,15 +54,15 @@ var rootCommand = new RootCommand()
 rootCommand.Handler = CommandHandler.Create<string>((arg) => { /* do something */ });
 ```
 
-### Option ([System.CommandLine.Option<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Option%7BT%7D.cs))
+## Option ([System.CommandLine.Option<T>](https://github.com/dotnet/command-line-api/blob/main/src/System.CommandLine/Option%7BT%7D.cs))
 
 - `Option<bool>` is set to `true` if Option exists, `false` otherwise. 
 
-#### Default value
+### Default value
 
 - use `defaultValue` or `getDefaultValue`
 
-#### Parse value
+### Parse value
 
 ```cs
 new Option<int>(
@@ -76,9 +74,9 @@ new Option<int>(
 ),
 ```
 
-#### Version
+### Version
 
-##### Customization
+#### Customization
 
 ```cs
 using System.Reflection;
@@ -89,7 +87,7 @@ using System.Reflection;
 <GenerateAssemblyInformationalVersionAttribute>false</GenerateAssemblyInformationalVersionAttribute>
 ```
 
-### Cancelable
+## Cancelable
 
 ```cs
 rootCommand.Handler = CommandHandler.Create((CancellationToken token) =>
