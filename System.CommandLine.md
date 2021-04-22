@@ -46,6 +46,10 @@ var rootCommand = new RootCommand()
 };
 ```
 
+### Option
+
+- `Option<bool>` is set to `true` if Option exists, `false` otherwise. 
+
 ### Cancelable
 
 ```cs
