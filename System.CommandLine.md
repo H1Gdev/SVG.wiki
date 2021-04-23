@@ -76,7 +76,19 @@ new Option<int>(
 
 ### Version
 
+Display [AssemblyInformationalVersionAttribute.InformationalVersion](https://docs.microsoft.com/dotnet/api/system.reflection.assemblyinformationalversionattribute.informationalversion) or [AssemblyName.Version](https://docs.microsoft.com/dotnet/api/system.reflection.assemblyname.version).
+
 #### Customization
+
+##### Set on project file
+
+```.csproj
+<PropertyGroup>
+  <InformationalVersion>0.1.0 beta</InformationalVersion>
+</PropertyGroup>
+```
+
+##### Set on Source file
 
 ```cs
 using System.Reflection;
@@ -84,7 +96,17 @@ using System.Reflection;
 [assembly: AssemblyInformationalVersion("0.1.0 beta")]
 ```
 ```.csproj
-<GenerateAssemblyInformationalVersionAttribute>false</GenerateAssemblyInformationalVersionAttribute>
+<PropertyGroup>
+  <GenerateAssemblyInformationalVersionAttribute>false</GenerateAssemblyInformationalVersionAttribute>
+</PropertyGroup>
+```
+
+- [Assembly info generation properties](https://docs.microsoft.com/dotnet/core/project-sdk/msbuild-props#assembly-info-generation-properties)
+
+##### Set Option<T> for version
+
+```cs
+new Option<bool>("--version", "Display version information"),
 ```
 
 ## Cancelable
