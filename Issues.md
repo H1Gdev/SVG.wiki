@@ -31,10 +31,6 @@ gaussian
 * more two
 * filter effect error policy(throw exception and output original)
 
-https://github.com/vvvv/SVG/issues/604
-
-- ReadAttributeValue
-
 https://github.com/vvvv/SVG/issues/84
 
 ```svg
