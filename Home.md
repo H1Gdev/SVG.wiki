@@ -178,18 +178,18 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 
 ## Svg.Pathing
 
-|Command|Class|
+|Class|Command|
 |:-|:-|
-|`M`|`SvgMoveToSegment`|
-|`Z`|`SvgClosePathSegment`|
-|`L`|`SvgLineSegment`|
-|`H`|`SvgLineSegment`|
-|`V`|`SvgLineSegment`|
-|`C`|`SvgCubicCurveSegment`|
-|`S`|`SvgCubicCurveSegment`|
-|`Q`|`SvgQuadraticCurveSegment`|
-|`T`|`SvgQuadraticCurveSegment`|
-|`A`|`SvgArcSegment`|
+|`SvgMoveToSegment`|`M` `m`|
+|`SvgClosePathSegment`|`Z` `z`|
+|`SvgLineSegment`|`L` `l`|
+||`H` `h`|
+||`V` `v`|
+|`SvgCubicCurveSegment`|`C` `c`|
+||`S` `s`|
+|`SvgQuadraticCurveSegment`|`Q` `q`|
+||`T` `t`|
+|`SvgArcSegment`|`A` `a`|
 
 ## Svg.FilterEffects
 
