@@ -328,6 +328,10 @@ GDI+(Graphics Device Interface +)
 
 - [.NET Standard](https://docs.microsoft.com/dotnet/standard/net-standard)
 
+## Assembly
+
+- [Strong Name Signing](https://docs.microsoft.com/dotnet/standard/assembly/strong-named)
+
 ## [NUnit](https://nunit.org/)
 
 - [nunit/nunit](https://github.com/nunit/nunit)
