@@ -18,6 +18,10 @@ Scalable Vector Graphics
 - [SVG 1.1 (Second Edition)](https://www.w3.org/TR/SVG11/)
 - [SVG 1.0](https://www.w3.org/TR/SVG10/)
 
+|Combinator||
+|:-|:-|
+|`\|\|`|Concat|
+
 ## MDN
 
 [SVG: Scalable Vector Graphics](https://developer.mozilla.org/docs/Web/SVG)
