@@ -270,6 +270,8 @@ GDI+(Graphics Device Interface +)
 - `GetBounds()`
   - `GetBounds()` is readonly. (returns Bounds copied.)
   - Bounds is only draw area. (Whitespace character etc. at both ends are not included.)
+- `AddPath()`
+  - `AddPath()` cannot set empty `GraphicsPath`(`PointCount` is zero). (`ArgumentException` is thrown.)
 
 ### [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 
