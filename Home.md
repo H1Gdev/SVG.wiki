@@ -338,6 +338,7 @@ GDI+(Graphics Device Interface +)
 
 ### [.NET](https://github.com/dotnet/core)
 
+- [.NET repositories](https://github.com/dotnet/core/blob/main/Documentation/core-repos.md)
 - [.NET Runtime](https://github.com/dotnet/runtime)
 
 ## Tests
