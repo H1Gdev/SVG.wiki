@@ -322,23 +322,23 @@ GDI+(Graphics Device Interface +)
 
 ### .NET Framework
 
-[Reference Source](https://referencesource.microsoft.com/)
+- [Reference Source](https://referencesource.microsoft.com/)
 
 #### Assembly
 
 - [Strong Name Signing](https://docs.microsoft.com/dotnet/standard/assembly/strong-named)
 
-### .NET Core
-
-[dotnet/core](https://github.com/dotnet/core)
+### [.NET Core](https://github.com/dotnet/core)
 
 - [.NET Core 2.2 for Visual Studio 2017](https://dotnet.microsoft.com/download/visual-studio-sdks)
 
-### .NET Standard
-
-[dotnet/standard](https://github.com/dotnet/standard)
+### ~~[.NET Standard](https://github.com/dotnet/standard)~~
 
 - [.NET Standard](https://docs.microsoft.com/dotnet/standard/net-standard)
+
+### [.NET](https://github.com/dotnet/core)
+
+- [.NET Runtime](https://github.com/dotnet/runtime)
 
 ## Tests
 
