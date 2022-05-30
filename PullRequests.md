@@ -4,30 +4,6 @@ font-family `+`
 
 https://www.w3.org/TR/css-fonts-3/#font-family-prop
 
-### Paths
-Relative commands cannot be expressed in code.
-
-* move ToAbsolute().
-* only convert in SvgPathBuilder.
-
-#### absolute
-```svg
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200">
-<path d="M100 20 L20 180 L180 180 Z" />
-</svg>
-```
-
-#### relative
-```svg
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200">
-<path d="m100 20 l-80 160 l160 0 z" />
-</svg>
-```
-
-
-
 
 
 `GraphicsPath` not disposed...
