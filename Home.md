@@ -365,7 +365,9 @@ GDI+(Graphics Device Interface +)
 - [Environment.CurrentDirectory](https://docs.microsoft.com/dotnet/api/system.environment.currentdirectory)
 - [Directory.GetCurrentDirectory()](https://docs.microsoft.com/dotnet/api/system.io.directory.getcurrentdirectory)
 
-## Windows Forms
+## Windows Application
+
+### Windows Form
 
 ### Windows Presentation Foundation (WPF)
 
