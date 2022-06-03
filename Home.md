@@ -374,3 +374,7 @@ GDI+(Graphics Device Interface +)
 - XAML(eXtensible Application Markup Language)
 
 ### [Universal Windows Platform (UWP)](https://docs.microsoft.com/windows/uwp/)
+
+### [Windows UI Library (WinUI)](https://docs.microsoft.com/windows/apps/winui/)
+
+- Latest version is `WinUI 3`.
