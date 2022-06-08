@@ -6,8 +6,9 @@
   - [`global` modifier](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/using-directive#global-modifier)
   - [`static` modifier](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/using-directive#static-modifier)
   - [`using` alias](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/using-directive#using-alias)
-- [top-level statement](https://docs.microsoft.com/dotnet/csharp/fundamentals/program-structure/top-level-statements)
+- [Top-level statement](https://docs.microsoft.com/dotnet/csharp/fundamentals/program-structure/top-level-statements)
   - [Global namespace](https://docs.microsoft.com/dotnet/csharp/fundamentals/program-structure/top-level-statements#global-namespace)
+  - Can use `async`/`await`.
 - [File scoped `namespace` declaration](https://docs.microsoft.com/dotnet/csharp/language-reference/keywords/namespace)
 
 ## Project file
