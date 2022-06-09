@@ -117,9 +117,8 @@ if (!emitResult.Success)
 ### Packages
 
 ```cs
-#if NETFRAMEWORK
 using System.Reflection;
-#else
+#if !NETFRAMEWORK
 using System.Runtime.Loader;
 #endif
 ```
