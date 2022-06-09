@@ -3,3 +3,140 @@
 [![Nuget](https://img.shields.io/nuget/v/Microsoft.CodeAnalysis.CSharp.svg)](https://nuget.org/packages/Microsoft.CodeAnalysis.CSharp)
 
 [.NET API browser - Roslyn](https://docs.microsoft.com/dotnet/api/?view=roslyn-dotnet-4.2.0)
+
+## Packages
+
+```cs
+using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis.CSharp;
+using Microsoft.CodeAnalysis.Text;
+```
+
+## Source code
+
+```cs
+var source = @"
+using System;
+
+class Program
+{
+    public static void Main()
+    {
+        Console.WriteLine(""Hello, World!"");
+    }
+}
+";
+var sourceText = SourceText.From(source, Encoding.UTF8);
+
+var options = CSharpParseOptions.Default
+    .WithLanguageVersion(LanguageVersion.CSharp8);
+
+var syntaxTree = CSharpSyntaxTree.ParseText(
+#if false
+    // use string.
+    source,
+#else
+    // use SourceText.
+    sourceText,
+#endif
+    options
+)
+    .WithFilePath(Path.Combine(sourcePath, "Program.cs"));
+```
+
+## Reference
+
+```cs
+var runtimeDirectoryPath = System.Runtime.InteropServices.RuntimeEnvironment.GetRuntimeDirectory();
+var references = new MetadataReference[]
+{
+    MetadataReference.CreateFromFile(typeof(object).Assembly.Location),
+    MetadataReference.CreateFromFile(Path.Combine(runtimeDirectoryPath, "mscorlib.dll")),
+    MetadataReference.CreateFromFile(Path.Combine(runtimeDirectoryPath, "System.Runtime.dll")),
+    // add References if needed.
+    MetadataReference.CreateFromFile(Path.Combine(runtimeDirectoryPath, "System.Console.dll")),
+};
+// target framework depends on using libraries.
+```
+
+```cs
+var entryAssemblyPath = System.Reflection.Assembly.GetEntryAssembly()?.Location ?? string.Empty;
+var callingAssemblyPath = System.Reflection.Assembly.GetCallingAssembly()?.Location ?? string.Empty;
+var executingAssemblyPath = System.Reflection.Assembly.GetExecutingAssembly()?.Location ?? string.Empty;
+```
+
+## Build
+
+```cs
+var compilationOptions = new CSharpCompilationOptions(
+    OutputKind.DynamicallyLinkedLibrary
+)
+    .WithOptimizationLevel(OptimizationLevel.Release)
+    // if needed.
+    .WithUsings(new[] { "System.IO" });
+
+var compilation = CSharpCompilation.Create(
+    "ConsoleApp.dll",
+    // source code(s).
+    new[] { syntaxTree },
+    references,
+    compilationOptions
+);
+```
+
+### On File
+
+```cs
+var assemblyPath = Path.Combine(buildPath, "ConsoleApp.dll");
+var emitResult = compilation.Emit(assemblyPath);
+```
+
+### On Memory
+
+```cs
+using var stream = new MemoryStream();
+var emitResult = compilation.Emit(stream);
+```
+
+### Result
+
+```cs
+foreach (var diagnostic in emitResult.Diagnostics)
+{
+    var pos = diagnostic.Location.GetLineSpan();
+    var location = "(" + pos.Path + "@Line" + (pos.StartLinePosition.Line + 1) + ":" + (pos.StartLinePosition.Character + 1) + ")";
+    Console.WriteLine($"[{diagnostic.Severity}, {location}] {diagnostic.Id}, {diagnostic.GetMessage()}");
+}
+
+if (!emitResult.Success)
+    throw new SystemException("Compile error occured.");
+```
+
+## Run
+
+### Packages
+
+```cs
+using System.Runtime.Loader;
+```
+
+### On File
+
+```cs
+var assembly = AssemblyLoadContext.Default.LoadFromAssemblyPath(assemblyPath);
+```
+
+### On Memory
+
+```cs
+stream.Seek(0, SeekOrigin.Begin);
+var assembly = AssemblyLoadContext.Default.LoadFromStream(stream);
+```
+
+### Run
+
+```cs
+var type = assembly.GetType("Program");
+var method = type?.GetMethod("Main");
+method?.Invoke(null, null);
+```
