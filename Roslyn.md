@@ -68,9 +68,7 @@ var executingAssemblyPath = System.Reflection.Assembly.GetExecutingAssembly()?.L
 ## Build
 
 ```cs
-var compilationOptions = new CSharpCompilationOptions(
-    OutputKind.DynamicallyLinkedLibrary
-)
+var compilationOptions = new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary)
     .WithOptimizationLevel(OptimizationLevel.Release)
     // if needed.
     .WithUsings(new[] { "System.IO" });
@@ -80,8 +78,7 @@ var compilation = CSharpCompilation.Create(
     // source code(s).
     new[] { syntaxTree },
     references,
-    compilationOptions
-);
+    compilationOptions);
 ```
 
 ### On File
