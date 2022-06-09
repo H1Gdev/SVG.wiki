@@ -91,8 +91,8 @@ var emitResult = compilation.Emit(assemblyPath);
 ### On Memory
 
 ```cs
-using var assemblyStream = new MemoryStream();
-var emitResult = compilation.Emit(assemblyStream);
+using var stream = new MemoryStream();
+var emitResult = compilation.Emit(stream);
 ```
 
 ### Result
