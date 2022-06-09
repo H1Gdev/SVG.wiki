@@ -114,20 +114,32 @@ if (!emitResult.Success)
 ### Packages
 
 ```cs
+#if NETFRAMEWORK
+using System.Reflection;
+#else
 using System.Runtime.Loader;
+#endif
 ```
 
 ### On File
 
 ```cs
+#if NETFRAMEWORK
+var assembly = Assembly.LoadFrom(assemblyPath);
+#else
 var assembly = AssemblyLoadContext.Default.LoadFromAssemblyPath(assemblyPath);
+#endif
 ```
 
 ### On Memory
 
 ```cs
 stream.Seek(0, SeekOrigin.Begin);
+#if NETFRAMEWORK
+var assembly = Assembly.Load(stream.ToArray());
+#else
 var assembly = AssemblyLoadContext.Default.LoadFromStream(stream);
+#endif
 ```
 
 ### Run
