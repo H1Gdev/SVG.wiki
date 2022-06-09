@@ -74,7 +74,7 @@ var compilationOptions = new CSharpCompilationOptions(OutputKind.DynamicallyLink
     .WithUsings(new[] { "System.IO" });
 
 var compilation = CSharpCompilation.Create(
-    "ConsoleApp.dll",
+    "ConsoleApp",
     // source code(s).
     new[] { syntaxTree },
     references,
@@ -84,7 +84,7 @@ var compilation = CSharpCompilation.Create(
 ### On File
 
 ```cs
-var assemblyPath = Path.Combine(buildPath, "ConsoleApp.dll");
+var assemblyPath = Path.Combine(buildPath, $"{compilation.AssemblyName}.dll");
 var emitResult = compilation.Emit(assemblyPath);
 ```
 
