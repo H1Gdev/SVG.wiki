@@ -18,11 +18,14 @@ using Microsoft.CodeAnalysis.Text;
 var source = @"
 using System;
 
-class Program
+namespace ConsoleApp
 {
-    public static void Main()
+    internal class Program
     {
-        Console.WriteLine(""Hello, World!"");
+        static void Main()
+        {
+            Console.WriteLine(""Hello, World!"");
+        }
     }
 }
 ";
@@ -145,7 +148,7 @@ var assembly = AssemblyLoadContext.Default.LoadFromStream(stream);
 ### Run
 
 ```cs
-var type = assembly.GetType("Program");
-var method = type?.GetMethod("Main");
+var type = assembly.GetType("ConsoleApp.Program");
+var method = type?.GetMethod("Main", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
 method?.Invoke(null, null);
 ```
