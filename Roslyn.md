@@ -26,7 +26,7 @@ class Program
     }
 }
 ";
-var sourceText = SourceText.From(source, Encoding.UTF8);
+var sourceText = SourceText.From(source, System.Text.Encoding.UTF8);
 
 var options = CSharpParseOptions.Default
     .WithLanguageVersion(LanguageVersion.CSharp8);
