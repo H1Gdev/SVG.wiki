@@ -104,9 +104,14 @@ var emitResult = compilation.Emit(stream);
 ```cs
 foreach (var diagnostic in emitResult.Diagnostics)
 {
+#if false
     var pos = diagnostic.Location.GetLineSpan();
-    var location = "(" + pos.Path + "@Line" + (pos.StartLinePosition.Line + 1) + ":" + (pos.StartLinePosition.Character + 1) + ")";
-    Console.WriteLine($"[{diagnostic.Severity}, {location}] {diagnostic.Id}, {diagnostic.GetMessage()}");
+    var location = $"{pos.Path}({pos.StartLinePosition.Line + 1},{pos.StartLinePosition.Character + 1})";
+    Console.WriteLine($"{location}: {diagnostic.Severity} {diagnostic.Id}: {diagnostic.GetMessage()}");
+#else
+    // use DiagnosticFormatter internally.
+    Console.WriteLine(diagnostic);
+#endif
 }
 
 if (!emitResult.Success)
