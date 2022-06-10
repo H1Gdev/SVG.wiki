@@ -71,7 +71,7 @@ var executingAssemblyPath = System.Reflection.Assembly.GetExecutingAssembly()?.L
 ## Build
 
 ```cs
-var compilationOptions = new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary)
+var compilationOptions = new CSharpCompilationOptions(OutputKind.ConsoleApplication)
     .WithOptimizationLevel(OptimizationLevel.Release)
     // if needed.
     .WithUsings(new[] { "System.IO" });
