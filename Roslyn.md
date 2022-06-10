@@ -87,7 +87,8 @@ var compilation = CSharpCompilation.Create(
 ### On File
 
 ```cs
-var assemblyPath = Path.Combine(buildPath, $"{compilation.AssemblyName}.{(compilationOptions.OutputKind == OutputKind.ConsoleApplication ? "exe" : "dll")}");
+var assemblyFile = $"{compilation.AssemblyName}.{(compilationOptions.OutputKind == OutputKind.ConsoleApplication ? "exe" : "dll")}";
+var assemblyPath = Path.Combine(buildPath, assemblyFile);
 var emitResult = compilation.Emit(assemblyPath);
 ```
 
