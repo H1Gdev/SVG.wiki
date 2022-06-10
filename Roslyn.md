@@ -32,7 +32,7 @@ namespace ConsoleApp
 var sourceText = SourceText.From(source, System.Text.Encoding.UTF8);
 
 var options = CSharpParseOptions.Default
-    .WithLanguageVersion(LanguageVersion.CSharp8);
+    .WithLanguageVersion(LanguageVersion.LatestMajor);
 
 var syntaxTree = CSharpSyntaxTree.ParseText(
 #if false
