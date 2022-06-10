@@ -74,7 +74,7 @@ var executingAssemblyPath = System.Reflection.Assembly.GetExecutingAssembly()?.L
 var compilationOptions = new CSharpCompilationOptions(OutputKind.ConsoleApplication)
     .WithOptimizationLevel(OptimizationLevel.Release)
     // if needed.
-    .WithUsings(new[] { "System.IO" });
+    .WithUsings(new[] { "System.IO" }); // used only in scripting ??
 
 var compilation = CSharpCompilation.Create(
     "ConsoleApp",
