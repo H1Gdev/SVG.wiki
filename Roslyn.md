@@ -150,6 +150,23 @@ var assembly = AssemblyLoadContext.Default.LoadFromStream(stream);
 #endif
 ```
 
+### Context
+
+```cs
+#if !NETFRAMEWORK
+var assemblyLoadContext = new AssemblyLoadContext(compilation.AssemblyName, true);
+
+try
+{
+    // load from assemblyLoadContext.
+}
+finally
+{
+    assemblyLoadContext.Unload();
+}
+#endif
+```
+
 ### Run
 
 ```cs
