@@ -115,7 +115,7 @@ foreach (var diagnostic in emitResult.Diagnostics)
 }
 
 if (!emitResult.Success)
-    throw new SystemException("Compile error occured.");
+    throw new InvalidProgramException("Compile error occured.");
 ```
 
 ## Run
