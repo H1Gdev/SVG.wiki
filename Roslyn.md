@@ -152,8 +152,6 @@ var assembly = AssemblyLoadContext.Default.LoadFromStream(stream);
 
 ### Context
 
-- If unload assembly.
-
 ```cs
 #if !NETFRAMEWORK
 var assemblyLoadContext = new AssemblyLoadContext(compilation.AssemblyName, true);
@@ -168,6 +166,7 @@ finally
 }
 #endif
 ```
+- If unload assembly.
 
 ### Run
 
