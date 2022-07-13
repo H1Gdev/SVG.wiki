@@ -214,6 +214,7 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 ### CSS
 
 - [ExCSS](https://github.com/TylerBrinks/ExCSS)
+  - full LINQ support.
 - [Fizzler](https://github.com/atifaziz/Fizzler)
   - like functional. 
 
