@@ -304,10 +304,13 @@ GDI+(Graphics Device Interface +)
 - [GraphicsPath](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.graphicspath) ★
 - [Matrix](https://docs.microsoft.com/dotnet/api/system.drawing.drawing2d.matrix)
 - [Image](https://docs.microsoft.com/dotnet/api/system.drawing.image)
+  - [Bitmap](https://docs.microsoft.com/dotnet/api/system.drawing.bitmap)
+  - Must **keep** `Stream` open for lifetime of `Image`.
 - [Graphics](https://docs.microsoft.com/dotnet/api/system.drawing.graphics)
 - [ImageAttributes](https://docs.microsoft.com/dotnet/api/system.drawing.imaging.imageattributes)
 - [StringFormat](https://docs.microsoft.com/dotnet/api/system.drawing.stringformat)
 - [PrivateFontCollection](https://docs.microsoft.com/dotnet/api/system.drawing.text.privatefontcollection)
+- [Stream](https://docs.microsoft.com/dotnet/api/system.io.stream)
 
 # .NET
 
