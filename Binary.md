@@ -10,6 +10,8 @@
 - Read<_TYPE_><_ENDIAN_>
 - TryRead<_TYPE_><_ENDIAN_>
 
+## Type to Type
+
 ## Endian
 
 - [ReverseEndianness](https://learn.microsoft.com/dotnet/api/system.buffers.binary.binaryprimitives.reverseendianness)
