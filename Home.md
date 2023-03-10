@@ -382,3 +382,10 @@ GDI+(Graphics Device Interface +)
 ### [Windows UI Library (WinUI)](https://docs.microsoft.com/windows/apps/winui/)
 
 - Latest version is `WinUI 3`.
+
+## Documentation
+
+### [docfx](https://github.com/dotnet/docfx)
+
+[![Nuget](https://img.shields.io/nuget/v/docfx)](https://nuget.org/packages/docfx)
+[![Nuget](https://img.shields.io/nuget/v/docfx.console)](https://nuget.org/packages/docfx.console)
