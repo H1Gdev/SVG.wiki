@@ -142,14 +142,27 @@ public RectangleF Bounds { get; }
 
 #### SvgPaintServer
 
-|`SvgElement`||||||
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|&uarr;||||||
-|`SvgPaintServer`||||||
-|&uarr;|&uarr;|&uarr;|&uarr;||&uarr;|
-|`SvgColourServer`|`SvgDeferredPaintServer`|`SvgFallbackPaintServer`|`SvgGradientServer`||`SvgPatternServer`|
-||||&uarr;|&uarr;||
-||||`SvgLinearGradientServer`|`SvgRadialGradientServer`||
+```mermaid
+classDiagram
+    class SvgElement {}
+    class SvgPaintServer {}
+    class SvgColourServer {}
+    class SvgDeferredPaintServer {}
+    class SvgFallbackPaintServer {}
+    class SvgGradientServer {}
+    class SvgPatternServer {}
+    class SvgLinearGradientServer {}
+    class SvgRadialGradientServer {}
+
+    SvgElement <|-- SvgPaintServer
+    SvgPaintServer <|-- SvgColourServer
+    SvgPaintServer <|-- SvgDeferredPaintServer
+    SvgPaintServer <|-- SvgFallbackPaintServer
+    SvgPaintServer <|-- SvgGradientServer
+    SvgPaintServer <|-- SvgPatternServer
+    SvgGradientServer <|-- SvgLinearGradientServer
+    SvgGradientServer <|-- SvgRadialGradientServer
+```
 
 [SpecifyingPaint](https://www.w3.org/TR/SVG11/painting.html#SpecifyingPaint)
 
@@ -213,6 +226,16 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 |:-:|:-:|
 |&uarr;|&uarr;|
 |`SvgFilter`|`SvgFilterPrimitive`|
+
+```mermaid
+classDiagram
+    class SvgElement {}
+    class SvgFilter {}
+    class SvgFilterPrimitive {}
+
+    SvgElement <|-- SvgFilter
+    SvgElement <|-- SvgFilterPrimitive
+```
 
 ## Svg.Css
 
