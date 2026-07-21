@@ -222,11 +222,6 @@ g.SmoothingMode = SmoothingMode.AntiAlias;
 |`SvgFilter`|`<filter>`|
 |`SvgGaussianBlur`|`<feGaussianBlur>`|
 
-|`SvgElement`||
-|:-:|:-:|
-|&uarr;|&uarr;|
-|`SvgFilter`|`SvgFilterPrimitive`|
-
 ```mermaid
 classDiagram
     class SvgElement {}
