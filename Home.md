@@ -54,14 +54,19 @@ Scalable Vector Graphics
 |`SvgUnknownElement`||
 |`NonSvgElement`||
 
-|`SvgElement`||
-|:-:|:-:|
-|&uarr;||
-|`SvgVisualElement`||
-|&uarr;|&uarr;|
-|`SvgPathBasedElement`|`SvgTextBase`|
-|&uarr;||
-|`SvgMarkerElement`||
+```mermaid
+classDiagram
+    class SvgElement {}
+    class SvgVisualElement {}
+    class SvgPathBasedElement {}
+    class SvgTextBase {}
+    class SvgMarkerElement {}
+
+    SvgElement <|-- SvgVisualElement
+    SvgVisualElement <|-- SvgPathBasedElement
+    SvgVisualElement <|-- SvgTextBase
+    SvgPathBasedElement <|-- SvgMarkerElement
+```
 
 #### SvgElement
 
